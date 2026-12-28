@@ -35,6 +35,8 @@ This repo is public: nothing about the app's owner belongs here. Use GB English.
   old id to keep the app's saved settings for it.
 - Delete shows more than eight weeks old, and fighters no longer in any show.
 - New fighters: add an entry to `data/fighters.json`. Check the Wikipedia page is the boxer, not a namesake.
+- The build lists photos with no face position. Add one to `data/faces.json` (see README.md) if you can view the photo. Without
+  one the app shows the top of the photo, so it is optional. Never guess it.
 
 ## Checks
 `python3 -m unittest discover tools`, after changing anything in `tools/`.

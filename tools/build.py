@@ -265,6 +265,7 @@ def main():
     full = "--all" in sys.argv
     events = json.loads((ROOT / "data/events.json").read_text())
     known = json.loads((ROOT / "data/fighters.json").read_text())
+    faces = json.loads((ROOT / "data/faces.json").read_text())
     cache_file = ROOT / "data/wikipedia.json"
     cache = json.loads(cache_file.read_text()) if cache_file.exists() else {}
     today = dt.datetime.now(UK).date()
@@ -286,7 +287,7 @@ def main():
             cache[t] = dict(data, checked=today.isoformat())
         cache = {t: v for t, v in cache.items() if t in titles}
 
-    fighters = {}
+    fighters, unplaced = {}, []
     for fid, name in used.items():
         k = known.get(fid, {})
         f = {x: v for x, v in cache.get(k.get("wiki"), {}).items() if x != "checked"}
@@ -296,6 +297,11 @@ def main():
             f["flag"] = FLAGS.get(f["country"], "")
             if not f["flag"]:
                 problems.append(f"no flag for {f['country']} ({name})")
+        if f.get("photo"):
+            face = faces.get(f["photo"]["page"].split("File:")[-1])
+            f["photo"] = dict(f["photo"], **({"face": face} if face else {}))
+            if not face:
+                unplaced.append(name)
         fighters[fid] = f
 
     out, seen = [], set()
@@ -341,6 +347,8 @@ def main():
         sys.exit(1)
     print(f"{len(out)} events, {len(fighters)} fighters, {sum('photo' in f for f in fighters.values())} photos, "
           f"{sum('wins' in f for f in fighters.values())} records")
+    if unplaced:
+        print("No face position in data/faces.json:", ", ".join(unplaced))
     if "--check" in sys.argv:
         return
     cache_file.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
