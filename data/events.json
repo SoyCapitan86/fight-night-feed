@@ -1,0 +1,1217 @@
+[
+ {
+  "date": "2026-12-11",
+  "venue": "Principality Stadium",
+  "city": "Cardiff",
+  "country": "Wales",
+  "channels": [
+   {
+    "id": "netflix",
+    "ppv": false
+   }
+  ],
+  "sources": [
+   "https://www.boxingscene.com/results",
+   "https://cagesidepress.com/2026/12/11/tyson-fury-vs-anthony-joshua-full-card-results/"
+  ],
+  "bouts": [
+   {
+    "red": "Anthony Joshua",
+    "blue": "Tyson Fury",
+    "weight": "Heavyweight",
+    "rounds": 12,
+    "title": "WBA title",
+    "result": {
+     "winner": "Anthony Joshua",
+     "method": "Majority decision",
+     "round": 12
+    }
+   },
+   {
+    "red": "Joe Cordina",
+    "blue": "Mauricio Lara",
+    "weight": "Super featherweight",
+    "rounds": 10,
+    "result": {
+     "winner": "Joe Cordina",
+     "method": "Unanimous decision",
+     "round": 10
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "venue": "The O2",
+  "city": "Belfast",
+  "country": "Northern Ireland",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "mainWalk": "2026-12-19T22:00",
+  "sources": [
+   "https://www.maxboxing.com/news/boxing-results-this-weekend-19-20-december-2026",
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Anthony Cacace",
+    "blue": "Nick Ball",
+    "weight": "Super featherweight",
+    "rounds": 12,
+    "title": "WBA (Super) title",
+    "result": {
+     "winner": "Anthony Cacace",
+     "method": "Unanimous decision",
+     "round": 12
+    }
+   },
+   {
+    "red": "Lewis Crocker",
+    "blue": "Owen Cooper",
+    "weight": "Welterweight",
+    "result": {
+     "winner": "Lewis Crocker",
+     "method": "Stoppage",
+     "round": 3
+    }
+   },
+   {
+    "red": "Steven Cairns",
+    "blue": "Josh Blenkiron",
+    "weight": "Lightweight",
+    "rounds": 10,
+    "result": {
+     "winner": "Steven Cairns",
+     "method": "Unanimous decision",
+     "round": 10
+    }
+   },
+   {
+    "red": "Henry Turner",
+    "blue": "Tyrone McKenna",
+    "weight": "Welterweight",
+    "rounds": 10,
+    "result": {
+     "winner": "Henry Turner",
+     "method": "Unanimous decision",
+     "round": 10
+    }
+   },
+   {
+    "red": "Reese Lynch",
+    "blue": "Paddy Walsh",
+    "weight": "Super lightweight",
+    "result": {
+     "winner": "Reese Lynch",
+     "method": "Stoppage",
+     "round": 3
+    }
+   },
+   {
+    "red": "Adam Olaniyan",
+    "blue": "Olexandr Streltsov",
+    "weight": "Heavyweight",
+    "result": {
+     "winner": "Adam Olaniyan",
+     "method": "Stoppage",
+     "round": 1
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "venue": "Chase Center",
+  "city": "San Francisco",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2026-12-20T01:00",
+  "mainWalk": "2026-12-20T04:00",
+  "sources": [
+   "https://www.maxboxing.com/news/boxing-results-this-weekend-19-20-december-2026",
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Devin Haney",
+    "blue": "Liam Paro",
+    "weight": "Welterweight",
+    "rounds": 12,
+    "title": "WBO and IBF titles",
+    "result": {
+     "winner": "Devin Haney",
+     "method": "Unanimous decision",
+     "round": 12
+    }
+   },
+   {
+    "red": "Brian Norman Jr.",
+    "blue": "Abel Ramos",
+    "weight": "Welterweight",
+    "rounds": 10,
+    "result": {
+     "winner": "Brian Norman Jr.",
+     "method": "Unanimous decision",
+     "round": 10
+    }
+   },
+   {
+    "red": "Jesus Ramos",
+    "blue": "Francis Hogan",
+    "weight": "Middleweight",
+    "rounds": 12,
+    "title": "WBC interim title",
+    "result": {
+     "winner": "Jesus Ramos",
+     "method": "Stoppage",
+     "round": 12
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "venue": "Grand Arena",
+  "city": "Accra",
+  "country": "Ghana",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "mainWalk": "2026-12-20T21:00",
+  "sources": [
+   "https://www.maxboxing.com/news/boxing-results-this-weekend-19-20-december-2026",
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Jarrell Miller",
+    "blue": "Tony Yoka",
+    "weight": "Heavyweight",
+    "result": {
+     "winner": "Jarrell Miller",
+     "method": "Knockout",
+     "round": 4
+    }
+   },
+   {
+    "red": "Theophilus Allotey",
+    "blue": "Charlie Edwards",
+    "weight": "Super flyweight",
+    "title": "WBO Global title",
+    "result": {
+     "winner": "Theophilus Allotey",
+     "method": "Stoppage",
+     "round": 10
+    }
+   },
+   {
+    "red": "Samuel Takyi",
+    "blue": "Reece Bellotti",
+    "weight": "Lightweight",
+    "result": {
+     "winner": "Samuel Takyi",
+     "method": "Unanimous decision"
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "venue": "Coca-Cola Arena",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": true
+   },
+   {
+    "id": "prime",
+    "ppv": true
+   }
+  ],
+  "start": "2026-12-24T19:00",
+  "sources": [
+   "https://www.espn.com/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis",
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Jake Paul",
+    "blue": "Cedric Doumbe",
+    "weight": "Cruiserweight",
+    "result": {
+     "winner": "Cedric Doumbe",
+     "method": "Knockout",
+     "round": 6
+    }
+   },
+   {
+    "red": "Chantelle Cameron",
+    "blue": "Mikaela Mayer",
+    "weight": "Super welterweight",
+    "title": "WBO, WBA and WBC titles",
+    "women": true,
+    "result": {
+     "winner": "Chantelle Cameron",
+     "method": "Decision"
+    }
+   },
+   {
+    "red": "Alistair Overeem",
+    "blue": "Errol Zimmerman",
+    "weight": "Heavyweight",
+    "result": {
+     "winner": "Alistair Overeem",
+     "method": "TKO",
+     "round": 5
+    }
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "venue": "Ota City General Gymnasium",
+  "city": "Tokyo",
+  "country": "Japan",
+  "channels": [],
+  "start": "2026-12-31T08:00",
+  "mainWalk": "2026-12-31T10:30",
+  "note": "No UK broadcaster has been confirmed. Sources give show starts between 05:00 and 08:00 UK time.",
+  "sources": [
+   "https://schedule.fightnews.com/",
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://boxingnext.com/fights/kazuto-ioka-vs-reymart-gaballo/"
+  ],
+  "bouts": [
+   {
+    "red": "Kazuto Ioka",
+    "blue": "Reymart Gaballo",
+    "weight": "Bantamweight",
+    "rounds": 12,
+    "title": "IBF title eliminator"
+   },
+   {
+    "red": "Daiya Kira",
+    "blue": "Jean Carlos Vargas",
+    "weight": "Flyweight",
+    "rounds": 12,
+    "title": "WBA (Regular) title"
+   },
+   {
+    "red": "Masataka Taniguchi",
+    "blue": "Erick Rosa",
+    "rounds": 10
+   },
+   {
+    "red": "Yuga Ozaki",
+    "blue": "Arvin Magramo",
+    "weight": "Light flyweight",
+    "rounds": 10,
+    "title": "WBC title eliminator"
+   },
+   {
+    "red": "Daigo Higa",
+    "blue": "Yonnaiquer Rondon",
+    "rounds": 8
+   }
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "venue": "UOB Live",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "channels": [],
+  "start": "2027-01-02T11:00",
+  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed.",
+  "sources": [
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
+   "https://schedule.fightnews.com/"
+  ],
+  "bouts": [
+   {
+    "red": "Floyd Mayweather Jr.",
+    "blue": "Matty Floyd",
+    "rounds": 8,
+    "title": "Exhibition"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-09",
+  "venue": "Coliseo de Puerto Rico",
+  "city": "San Juan",
+  "country": "Puerto Rico",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-10T00:00",
+  "mainWalk": "2027-01-10T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/amanda-serrano-vs-skye-falzon/",
+   "https://schedule.fightnews.com/",
+   "https://www.boxingscene.com/schedule"
+  ],
+  "bouts": [
+   {
+    "red": "Amanda Serrano",
+    "blue": "Skye Falzon",
+    "weight": "Featherweight",
+    "rounds": 12,
+    "title": "WBA and WBO titles",
+    "women": true
+   },
+   {
+    "red": "Oscar Collazo",
+    "blue": "Joey Canoy",
+    "weight": "Minimumweight",
+    "rounds": 12,
+    "title": "WBA title"
+   },
+   {
+    "red": "Adelaida Ruiz",
+    "blue": "LeAnna Cruz",
+    "weight": "Super flyweight",
+    "rounds": 10,
+    "title": "WBC title",
+    "women": true
+   },
+   {
+    "red": "Elise Soto",
+    "blue": "Mia Ellis",
+    "weight": "Super featherweight",
+    "rounds": 10,
+    "title": "Vacant WBO title",
+    "women": true
+   },
+   {
+    "red": "Jan Paul Rivera",
+    "blue": "TBA",
+    "rounds": 10
+   },
+   {
+    "red": "Shurretta Metcalf",
+    "blue": "Krystal Rosado",
+    "weight": "Bantamweight",
+    "rounds": 8,
+    "women": true
+   },
+   {
+    "red": "Juanmita Lopez",
+    "blue": "Mario Hernandez",
+    "rounds": 8
+   },
+   {
+    "red": "Alexis Chaparro",
+    "blue": "Daine Smikle",
+    "rounds": 8
+   }
+  ]
+ },
+ {
+  "date": "2027-01-09",
+  "venue": "Bournemouth International Centre",
+  "city": "Bournemouth",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "promotion": "Queensberry",
+  "status": "postponed",
+  "note": "Postponed after Ryan Garner was injured. A new date hasn't been announced.",
+  "sources": [
+   "https://sports.yahoo.com/boxing/articles/garners-title-defence-against-dickens-155408603.html",
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Ryan Garner",
+    "blue": "Jazza Dickens",
+    "weight": "Super featherweight",
+    "rounds": 12,
+    "title": "WBC interim title"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "venue": "Toyota Arena",
+  "city": "Tokyo",
+  "country": "Japan",
+  "channels": [],
+  "start": "2027-01-11T07:00",
+  "mainWalk": "2027-01-11T11:00",
+  "note": "No UK broadcaster has been confirmed. It's on Prime Video in Japan.",
+  "sources": [
+   "https://boxingnext.com/fights/shokichi-iwata-vs-rene-santiago/",
+   "https://schedule.fightnews.com/",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Shokichi Iwata",
+    "blue": "Rene Santiago",
+    "weight": "Light flyweight",
+    "rounds": 12,
+    "title": "WBC, WBA and WBO titles"
+   },
+   {
+    "red": "Tenshin Nasukawa",
+    "blue": "Antonio Vargas",
+    "weight": "Bantamweight",
+    "rounds": 10
+   },
+   {
+    "red": "Mikito Nakano",
+    "blue": "Cristobal Lorente",
+    "weight": "Featherweight",
+    "rounds": 10,
+    "title": "WBC final eliminator"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "venue": "M&S Bank Arena",
+  "city": "Liverpool",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-16T19:00",
+  "note": "Sources disagree on Sulaimaan's and Rafferty's opponents, so both are shown as TBA.",
+  "sources": [
+   "https://www.wheresthematch.com/live-boxing-on-tv/",
+   "https://boxingnext.com/fights/molly-mccann-vs-chloe-watson/",
+   "https://www.boxingscene.com/schedule",
+   "https://schedule.fightnews.com/"
+  ],
+  "bouts": [
+   {
+    "red": "Molly McCann",
+    "blue": "Chloe Watson",
+    "weight": "Bantamweight",
+    "rounds": 10,
+    "title": "Vacant Commonwealth title",
+    "women": true
+   },
+   {
+    "red": "Joe McGrail",
+    "blue": "Ionut Baluta",
+    "weight": "Super bantamweight",
+    "rounds": 10,
+    "title": "WBA Continental Gold title"
+   },
+   {
+    "red": "Ibraheem Sulaimaan",
+    "blue": "TBA",
+    "weight": "Super featherweight",
+    "title": "WBA International title"
+   },
+   {
+    "red": "Tom Rafferty",
+    "blue": "TBA"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "venue": "AO Arena",
+  "city": "Manchester",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "promotion": "Misfits Mania 2",
+  "note": "Influencer boxing. More bouts are being added, and it hasn't been confirmed whether it costs extra on DAZN.",
+  "sources": [
+   "https://news.bet365.com/en-gb/article/misfits-mania-2-all-you-need-to-know/2026121412023985820",
+   "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro"
+  ],
+  "bouts": [
+   {
+    "red": "Angry Ginge",
+    "blue": "Gymskin",
+    "weight": "Heavyweight"
+   },
+   {
+    "red": "Deji Olatunji",
+    "blue": "TBA"
+   },
+   {
+    "red": "Martyn Ford",
+    "blue": "Big Stacks",
+    "weight": "Heavyweight"
+   },
+   {
+    "red": "Dean Schneider",
+    "blue": "Tom Skinner",
+    "weight": "Heavyweight"
+   },
+   {
+    "red": "PK Humble",
+    "blue": "Jordan McCann",
+    "weight": "Heavyweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "venue": "Forum Horsens",
+  "city": "Horsens",
+  "country": "Denmark",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-23T18:00",
+  "mainWalk": "2027-01-23T22:00",
+  "sources": [
+   "https://boxingnext.com/fights/jacob-bank-vs-janibek-alimkhanuly/",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Jacob Bank",
+    "blue": "Janibek Alimkhanuly",
+    "weight": "Super middleweight",
+    "rounds": 12,
+    "title": "Vacant WBO title"
+   },
+   {
+    "red": "Linn Sandstrom",
+    "blue": "Itati Zuleta Perrogon",
+    "weight": "Flyweight",
+    "rounds": 10,
+    "title": "WBA interim title",
+    "women": true
+   },
+   {
+    "red": "Thorbjorn Boudigaard",
+    "blue": "Jordan Thompson",
+    "weight": "Heavyweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "venue": "Honda Center",
+  "city": "Anaheim",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-23T22:15",
+  "mainWalk": "2027-01-24T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/arnold-barboza-jr-vs-oscar-duarte/",
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://schedule.fightnews.com/"
+  ],
+  "bouts": [
+   {
+    "red": "Arnold Barboza Jr.",
+    "blue": "Oscar Duarte",
+    "weight": "Welterweight",
+    "rounds": 12
+   },
+   {
+    "red": "Brandon Adams",
+    "blue": "Ermal Hadribeaj",
+    "weight": "Super welterweight",
+    "rounds": 12,
+    "title": "Vacant WBC interim title"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "venue": "Cabaret du Casino de Montreal",
+  "city": "Montreal",
+  "country": "Canada",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-28T23:30",
+  "mainWalk": "2027-01-29T03:30",
+  "sources": [
+   "https://boxingnext.com/fights/",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Imam Khataev",
+    "blue": "Manuel Gallegos",
+    "weight": "Light heavyweight",
+    "rounds": 10,
+    "title": "NABF title"
+   },
+   {
+    "red": "Fendero",
+    "blue": "Green",
+    "weight": "Super middleweight",
+    "title": "WBC Continental title"
+   },
+   {
+    "red": "Guerrero",
+    "blue": "Rolls",
+    "weight": "150 lb catchweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "venue": "The Chelsea at The Cosmopolitan",
+  "city": "Las Vegas",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "sky",
+    "ppv": false
+   }
+  ],
+  "promotion": "Zuffa Boxing",
+  "start": "2027-01-30T02:00",
+  "mainWalk": "2027-01-30T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/edgar-berlanga-vs-connor-coyle/",
+   "https://www.boxingscene.com/schedule",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Edgar Berlanga",
+    "blue": "Connor Coyle",
+    "weight": "Super middleweight",
+    "rounds": 10
+   },
+   {
+    "red": "Andy Hiraoka",
+    "blue": "Ricardo Salas",
+    "weight": "Welterweight"
+   },
+   {
+    "red": "Cain Sandoval",
+    "blue": "Vlad Panin",
+    "weight": "Welterweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "venue": "Co-op Live",
+  "city": "Manchester",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "promotion": "Queensberry",
+  "start": "2027-01-30T18:00",
+  "sources": [
+   "https://www.fightmag.com/harry-powell-vs-jake-goodwin-added-to-dubois-parker-undercard/",
+   "https://dave.sport/news/dubois-parker-undercard-powell-goodwinn/",
+   "https://boxingnext.com/fights/daniel-dubois-vs-joseph-parker/"
+  ],
+  "bouts": [
+   {
+    "red": "Daniel Dubois",
+    "blue": "Joseph Parker",
+    "weight": "Heavyweight",
+    "rounds": 12,
+    "title": "WBO title"
+   },
+   {
+    "red": "Lewis Edmondson",
+    "blue": "Bradley Rea",
+    "weight": "Light heavyweight"
+   },
+   {
+    "red": "Louie O'Doherty",
+    "blue": "Michael Gomez Jr.",
+    "weight": "Lightweight"
+   },
+   {
+    "red": "Harry Powell",
+    "blue": "Jake Goodwin",
+    "weight": "Middleweight",
+    "rounds": 10,
+    "title": "Central Area title"
+   },
+   {
+    "red": "Jack Turner",
+    "blue": "TBA",
+    "weight": "Middleweight"
+   },
+   {
+    "red": "Lewis Richardson",
+    "blue": "TBA",
+    "weight": "Middleweight"
+   },
+   {
+    "red": "Billy Deniz",
+    "blue": "TBA",
+    "weight": "Super middleweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "venue": "BleauLive Theater",
+  "city": "Las Vegas",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-31T01:00",
+  "mainWalk": "2027-01-31T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/lindolfo-delgado-vs-arthur-biyarslanov/",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Lindolfo Delgado",
+    "blue": "Arthur Biyarslanov",
+    "weight": "Super lightweight",
+    "rounds": 12,
+    "title": "Vacant IBF title"
+   },
+   {
+    "red": "Albert Gonzalez",
+    "blue": "Sebastian Hernandez Reyes",
+    "weight": "Featherweight",
+    "rounds": 12,
+    "title": "WBC final eliminator"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "venue": "Brighton Centre",
+  "city": "Brighton",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "promotion": "MF Pro",
+  "note": "Doors open at 18:00.",
+  "sources": [
+   "https://boxingnext.com/fights/harlem-eubank-vs-greg-outlaw/",
+   "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro"
+  ],
+  "bouts": [
+   {
+    "red": "Harlem Eubank",
+    "blue": "Greg Outlaw",
+    "weight": "Welterweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "venue": "Borgata Hotel Casino",
+  "city": "Atlantic City",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "sky",
+    "ppv": false
+   }
+  ],
+  "promotion": "Zuffa Boxing",
+  "start": "2027-02-06T02:00",
+  "mainWalk": "2027-02-06T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/richardson-hitchins-vs-julian-rodriguez/"
+  ],
+  "bouts": [
+   {
+    "red": "Richardson Hitchins",
+    "blue": "Julian Rodriguez",
+    "weight": "Welterweight",
+    "rounds": 10
+   },
+   {
+    "red": "Jalil Hackett",
+    "blue": "Serhii Bohachuk",
+    "weight": "Middleweight",
+    "rounds": 10
+   },
+   {
+    "red": "Katzourakis",
+    "blue": "Ruiz",
+    "weight": "Middleweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "venue": "The O2",
+  "city": "London",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "mainWalk": "2027-02-06T23:00",
+  "note": "Doors open at 18:30.",
+  "sources": [
+   "https://boxingnext.com/fights/moses-itauma-vs-arslanbek-makhmudov/",
+   "https://globalboxingnews.co.uk/events/moses-itauma-vs-arslanbek-makhmudov-2027-02-06",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Moses Itauma",
+    "blue": "Arslanbek Makhmudov",
+    "weight": "Heavyweight",
+    "rounds": 10
+   },
+   {
+    "red": "Hamzah Sheeraz",
+    "blue": "Shakiel Thompson",
+    "weight": "Super middleweight",
+    "rounds": 12
+   },
+   {
+    "red": "Jono Carroll",
+    "blue": "Royston Barney-Smith",
+    "weight": "Super featherweight",
+    "rounds": 12,
+    "title": "IBO title"
+   },
+   {
+    "red": "Constantin Ursu",
+    "blue": "Ben Crocker",
+    "weight": "Welterweight",
+    "rounds": 12,
+    "title": "British and Commonwealth titles"
+   },
+   {
+    "red": "Tony Curtis",
+    "blue": "Matt McHale",
+    "weight": "Super flyweight",
+    "rounds": 12
+   },
+   {
+    "red": "Harvey Smith",
+    "blue": "Quaise Khademi",
+    "weight": "Bantamweight",
+    "rounds": 12
+   },
+   {
+    "red": "Arbnor Jashari",
+    "blue": "Sonny Hardy",
+    "weight": "Super featherweight",
+    "rounds": 8
+   }
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "venue": "MGM Grand Garden Arena",
+  "city": "Las Vegas",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": true
+   }
+  ],
+  "start": "2027-02-06T21:00",
+  "mainWalk": "2027-02-07T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/ryan-garcia-vs-teofimo-lopez/",
+   "https://split-decision.co.uk/boxing-schedule/"
+  ],
+  "bouts": [
+   {
+    "red": "Ryan Garcia",
+    "blue": "Teofimo Lopez",
+    "weight": "Welterweight",
+    "rounds": 12,
+    "title": "WBC title"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-13",
+  "venue": "",
+  "city": "",
+  "country": "",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "note": "Venue and start time are still to be announced.",
+  "sources": [
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Vasiliy Lomachenko",
+    "blue": "Charly Suarez",
+    "weight": "Super featherweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-14",
+  "venue": "Ryogoku Kokugikan",
+  "city": "Tokyo",
+  "country": "Japan",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-02-14T08:00",
+  "mainWalk": "2027-02-14T11:30",
+  "sources": [
+   "https://boxingnext.com/fights/junto-nakatani-vs-ramon-cardenas/",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Junto Nakatani",
+    "blue": "Ramon Cardenas",
+    "weight": "Super bantamweight",
+    "rounds": 12,
+    "title": "WBC interim title"
+   },
+   {
+    "red": "Andrew Moloney",
+    "blue": "Kyosuke Takami",
+    "weight": "Super flyweight",
+    "rounds": 12,
+    "title": "IBF title"
+   },
+   {
+    "red": "Anthony Olascuaga",
+    "blue": "Kosuke Tomioka",
+    "weight": "Flyweight",
+    "rounds": 12,
+    "title": "WBO title"
+   },
+   {
+    "red": "Ryusei Matsumoto",
+    "blue": "Leandro Zarate",
+    "weight": "Minimumweight",
+    "rounds": 12,
+    "title": "WBO title"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-20",
+  "venue": "Don Haskins Center",
+  "city": "El Paso",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "sky",
+    "ppv": false
+   }
+  ],
+  "note": "The UK start time hasn't been confirmed.",
+  "sources": [
+   "https://boxingnext.com/fights/caroline-dubois-vs-stephanie-han/"
+  ],
+  "bouts": [
+   {
+    "red": "Caroline Dubois",
+    "blue": "Stephanie Han",
+    "weight": "Lightweight",
+    "rounds": 10,
+    "title": "WBC, WBO and WBA titles",
+    "women": true
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "venue": "Copper Box Arena",
+  "city": "London",
+  "country": "England",
+  "channels": [],
+  "promotion": "Zuffa Boxing",
+  "note": "The UK channel hasn't been confirmed. Other Zuffa Boxing cards are listed on Sky Sports.",
+  "sources": [
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/"
+  ],
+  "bouts": [
+   {
+    "red": "Martin Bakole",
+    "blue": "TBA",
+    "weight": "Heavyweight"
+   },
+   {
+    "red": "Johnny Fisher",
+    "blue": "TBA",
+    "weight": "Heavyweight"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-27",
+  "venue": "State Farm Arena",
+  "city": "Atlanta",
+  "country": "United States",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-02-28T00:30",
+  "mainWalk": "2027-02-28T04:00",
+  "sources": [
+   "https://boxingnext.com/fights/jaron-ennis-vs-josh-kelly/",
+   "https://fightersweekly.com/fight-schedule/boxing/"
+  ],
+  "bouts": [
+   {
+    "red": "Jaron Ennis",
+    "blue": "Josh Kelly",
+    "weight": "Super welterweight",
+    "rounds": 12,
+    "title": "WBA, WBO and IBF titles"
+   }
+  ]
+ },
+ {
+  "date": "2027-03-06",
+  "venue": "AO Arena",
+  "city": "Manchester",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": true
+   }
+  ],
+  "promotion": "Boxxer",
+  "start": "2027-03-06T19:00",
+  "mainWalk": "2027-03-06T23:00",
+  "sources": [
+   "https://boxingnext.com/fights/chris-eubank-jr-vs-kell-brook/",
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://boxingschedule.co/chris-eubank-jr-vs-kell-brook-start-time-date-and-how-to-watch/"
+  ],
+  "bouts": [
+   {
+    "red": "Chris Eubank Jr.",
+    "blue": "Kell Brook",
+    "weight": "Super middleweight",
+    "rounds": 12
+   }
+  ]
+ },
+ {
+  "date": "2027-03-09",
+  "venue": "Tokyo Dome",
+  "city": "Tokyo",
+  "country": "Japan",
+  "channels": [
+   {
+    "id": "netflix",
+    "ppv": false
+   }
+  ],
+  "start": "2027-03-09T07:35",
+  "mainWalk": "2027-03-09T11:15",
+  "sources": [
+   "https://boxingnext.com/fights/naoya-inoue-vs-bruce-carrington/",
+   "https://www.boxingscene.com/schedule"
+  ],
+  "bouts": [
+   {
+    "red": "Naoya Inoue",
+    "blue": "Bruce Carrington",
+    "weight": "Featherweight",
+    "rounds": 12,
+    "title": "WBC title"
+   },
+   {
+    "red": "Takuma Inoue",
+    "blue": "TBA",
+    "rounds": 12
+   }
+  ]
+ },
+ {
+  "date": "2027-03-13",
+  "venue": "",
+  "city": "",
+  "country": "",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "note": "Venue and start time are still to be announced.",
+  "sources": [
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://split-decision.co.uk/boxing-schedule/"
+  ],
+  "bouts": [
+   {
+    "red": "William Zepeda",
+    "blue": "Jadier Herrera",
+    "weight": "Lightweight",
+    "rounds": 12,
+    "title": "WBC title"
+   }
+  ]
+ }
+]

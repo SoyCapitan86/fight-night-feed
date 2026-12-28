@@ -1,0 +1,519 @@
+{
+ "abel-ramos": {
+  "country": "United States"
+ },
+ "adam-olaniyan": {},
+ "adelaida-ruiz": {
+  "wiki": "Adelaida Ruiz",
+  "country": "United States"
+ },
+ "albert-gonzalez": {},
+ "alexis-chaparro": {},
+ "alistair-overeem": {
+  "country": "Netherlands"
+ },
+ "amanda-serrano": {
+  "wiki": "Amanda Serrano",
+  "country": "Puerto Rico"
+ },
+ "andrew-moloney": {
+  "wiki": "Andrew Moloney",
+  "country": "Australia"
+ },
+ "andy-hiraoka": {
+  "wiki": "Andy Hiraoka",
+  "country": "Japan"
+ },
+ "angry-ginge": {
+  "country": "England"
+ },
+ "anthony-cacace": {
+  "wiki": "Anthony Cacace",
+  "country": "Northern Ireland"
+ },
+ "anthony-joshua": {
+  "wiki": "Anthony Joshua",
+  "country": "England"
+ },
+ "anthony-olascuaga": {
+  "wiki": "Anthony Olascuaga",
+  "country": "United States"
+ },
+ "antonio-vargas": {
+  "wiki": "Antonio Vargas (boxer)",
+  "country": "United States"
+ },
+ "arbnor-jashari": {},
+ "arnold-barboza-jr": {
+  "wiki": "Arnold Barboza Jr.",
+  "country": "United States"
+ },
+ "arslanbek-makhmudov": {
+  "wiki": "Arslanbek Makhmudov",
+  "country": "Russia"
+ },
+ "arthur-biyarslanov": {
+  "wiki": "Arthur Biyarslanov",
+  "country": "Canada"
+ },
+ "arvin-magramo": {},
+ "ben-crocker": {
+  "wiki": "Ben Crocker (boxer)",
+  "country": "Wales"
+ },
+ "big-stacks": {},
+ "billy-deniz": {
+  "wins": 17,
+  "losses": 0,
+  "kos": 6
+ },
+ "bradley-rea": {
+  "wiki": "Bradley Rea",
+  "country": "England",
+  "wins": 23,
+  "losses": 2,
+  "kos": 12
+ },
+ "brandon-adams": {
+  "wiki": "Brandon Adams (boxer)",
+  "country": "United States"
+ },
+ "brian-norman-jr": {
+  "wiki": "Brian Norman Jr.",
+  "country": "United States"
+ },
+ "bruce-carrington": {
+  "wiki": "Bruce Carrington",
+  "country": "United States"
+ },
+ "cain-sandoval": {},
+ "caroline-dubois": {
+  "wiki": "Caroline Dubois (boxer)",
+  "country": "England"
+ },
+ "cedric-doumbe": {
+  "country": "France"
+ },
+ "chantelle-cameron": {
+  "wiki": "Chantelle Cameron",
+  "country": "England"
+ },
+ "charlie-edwards": {
+  "wiki": "Charlie Edwards (boxer)",
+  "country": "England"
+ },
+ "charly-suarez": {
+  "wiki": "Charly Suarez",
+  "country": "Philippines"
+ },
+ "chloe-watson": {
+  "wiki": "Chloe Watson (boxer)",
+  "country": "England"
+ },
+ "chris-eubank-jr": {
+  "wiki": "Chris Eubank Jr.",
+  "country": "England"
+ },
+ "connor-coyle": {
+  "wiki": "Connor Coyle",
+  "country": "Northern Ireland"
+ },
+ "constantin-ursu": {
+  "wiki": "Constantin Ursu",
+  "country": "England"
+ },
+ "cristobal-lorente": {},
+ "daigo-higa": {
+  "wiki": "Daigo Higa",
+  "country": "Japan"
+ },
+ "daine-smikle": {},
+ "daiya-kira": {
+  "country": "Japan"
+ },
+ "daniel-dubois": {
+  "wiki": "Daniel Dubois",
+  "country": "England"
+ },
+ "dean-schneider": {},
+ "deji-olatunji": {
+  "country": "England"
+ },
+ "devin-haney": {
+  "wiki": "Devin Haney",
+  "country": "United States"
+ },
+ "edgar-berlanga": {
+  "wiki": "Edgar Berlanga",
+  "country": "United States"
+ },
+ "elise-soto": {},
+ "erick-rosa": {},
+ "ermal-hadribeaj": {
+  "wiki": "Ermal Hadribeaj",
+  "country": "Albania"
+ },
+ "errol-zimmerman": {},
+ "fendero": {},
+ "floyd-mayweather-jr": {
+  "wiki": "Floyd Mayweather Jr.",
+  "country": "United States"
+ },
+ "francis-hogan": {},
+ "green": {},
+ "greg-outlaw": {
+  "country": "United States",
+  "wins": 19,
+  "losses": 2,
+  "kos": 11,
+  "stance": "Orthodox",
+  "heightCm": 180
+ },
+ "guerrero": {},
+ "gymskin": {},
+ "hamzah-sheeraz": {
+  "wiki": "Hamzah Sheeraz",
+  "country": "England"
+ },
+ "harlem-eubank": {
+  "country": "England",
+  "wins": 22,
+  "losses": 2,
+  "kos": 9,
+  "stance": "Orthodox",
+  "heightCm": 173
+ },
+ "harry-powell": {
+  "wins": 8,
+  "losses": 0,
+  "kos": 4
+ },
+ "harvey-smith": {},
+ "henry-turner": {},
+ "ibraheem-sulaimaan": {},
+ "imam-khataev": {
+  "wiki": "Imam Khataev",
+  "country": "Russia"
+ },
+ "ionut-baluta": {
+  "country": "Romania"
+ },
+ "itati-zuleta-perrogon": {},
+ "jack-turner": {
+  "wins": 14,
+  "losses": 0,
+  "kos": 13
+ },
+ "jacob-bank": {
+  "wiki": "Jacob Bank",
+  "country": "Denmark"
+ },
+ "jadier-herrera": {
+  "wiki": "Jadier Herrera",
+  "country": "Cuba"
+ },
+ "jake-goodwin": {
+  "wins": 9,
+  "losses": 3,
+  "draws": 1,
+  "kos": 1
+ },
+ "jake-paul": {
+  "wiki": "Jake Paul",
+  "country": "United States"
+ },
+ "jalil-hackett": {},
+ "jan-paul-rivera": {
+  "country": "Puerto Rico"
+ },
+ "janibek-alimkhanuly": {
+  "wiki": "Janibek Alimkhanuly",
+  "country": "Kazakhstan"
+ },
+ "jaron-ennis": {
+  "wiki": "Jaron Ennis",
+  "country": "United States"
+ },
+ "jarrell-miller": {
+  "wiki": "Jarrell Miller",
+  "country": "United States"
+ },
+ "jazza-dickens": {
+  "wiki": "Jazza Dickens",
+  "country": "England"
+ },
+ "jean-carlos-vargas": {},
+ "jesus-ramos": {},
+ "joe-cordina": {
+  "wiki": "Joe Cordina",
+  "country": "Wales"
+ },
+ "joe-mcgrail": {
+  "country": "England"
+ },
+ "joey-canoy": {
+  "wiki": "Joey Canoy",
+  "country": "Philippines"
+ },
+ "johnny-fisher": {
+  "country": "England"
+ },
+ "jono-carroll": {
+  "wiki": "Jono Carroll",
+  "country": "Ireland"
+ },
+ "jordan-mccann": {},
+ "jordan-thompson": {
+  "wiki": "Jordan Thompson (boxer)",
+  "country": "England"
+ },
+ "joseph-parker": {
+  "wiki": "Joseph Parker",
+  "country": "New Zealand"
+ },
+ "josh-blenkiron": {},
+ "josh-kelly": {
+  "wiki": "Josh Kelly (boxer)",
+  "country": "England"
+ },
+ "juanmita-lopez": {},
+ "julian-rodriguez": {},
+ "junto-nakatani": {
+  "wiki": "Junto Nakatani",
+  "country": "Japan"
+ },
+ "katzourakis": {},
+ "kazuto-ioka": {
+  "wiki": "Kazuto Ioka",
+  "country": "Japan"
+ },
+ "kell-brook": {
+  "wiki": "Kell Brook",
+  "country": "England"
+ },
+ "kosuke-tomioka": {},
+ "krystal-rosado": {},
+ "kyosuke-takami": {
+  "wiki": "Kyosuke Takami",
+  "country": "Japan"
+ },
+ "leandro-zarate": {},
+ "leanna-cruz": {},
+ "lewis-crocker": {
+  "wiki": "Lewis Crocker",
+  "country": "Northern Ireland"
+ },
+ "lewis-edmondson": {
+  "wiki": "Lewis Edmondson",
+  "country": "England",
+  "wins": 12,
+  "losses": 1,
+  "kos": 3
+ },
+ "lewis-richardson": {
+  "country": "England",
+  "wins": 3,
+  "losses": 0
+ },
+ "liam-paro": {
+  "wiki": "Liam Paro",
+  "country": "Australia"
+ },
+ "lindolfo-delgado": {
+  "wiki": "Lindolfo Delgado",
+  "country": "Mexico"
+ },
+ "linn-sandstrom": {
+  "wiki": "Linn Sandström",
+  "country": "Sweden"
+ },
+ "louie-o-doherty": {
+  "country": "England",
+  "wins": 12,
+  "losses": 0,
+  "draws": 1,
+  "kos": 3
+ },
+ "manuel-gallegos": {},
+ "mario-hernandez": {},
+ "martin-bakole": {
+  "wiki": "Martin Bakole",
+  "country": "DR Congo"
+ },
+ "martyn-ford": {
+  "country": "England"
+ },
+ "masataka-taniguchi": {
+  "wiki": "Masataka Taniguchi",
+  "country": "Japan"
+ },
+ "matt-mchale": {},
+ "matty-floyd": {},
+ "mauricio-lara": {
+  "wiki": "Mauricio Lara",
+  "country": "Mexico"
+ },
+ "mia-ellis": {},
+ "michael-gomez-jr": {
+  "country": "England",
+  "wins": 23,
+  "losses": 2,
+  "draws": 1,
+  "kos": 8
+ },
+ "mikaela-mayer": {
+  "wiki": "Mikaela Mayer",
+  "country": "United States"
+ },
+ "mikito-nakano": {},
+ "molly-mccann": {
+  "wiki": "Molly McCann",
+  "country": "England"
+ },
+ "moses-itauma": {
+  "wiki": "Moses Itauma",
+  "country": "England"
+ },
+ "naoya-inoue": {
+  "wiki": "Naoya Inoue",
+  "country": "Japan"
+ },
+ "nick-ball": {
+  "wiki": "Nick Ball (boxer)",
+  "country": "England"
+ },
+ "olexandr-streltsov": {},
+ "oscar-collazo": {
+  "wiki": "Oscar Collazo (boxer)",
+  "country": "Puerto Rico"
+ },
+ "oscar-duarte": {
+  "country": "Mexico",
+  "wins": 31,
+  "losses": 2,
+  "draws": 1,
+  "kos": 23,
+  "stance": "Orthodox",
+  "heightCm": 175,
+  "reachCm": 180
+ },
+ "owen-cooper": {},
+ "paddy-walsh": {},
+ "pk-humble": {},
+ "quaise-khademi": {
+  "wiki": "Quaise Khademi",
+  "country": "England"
+ },
+ "ramon-cardenas": {
+  "wiki": "Ramon Cardenas",
+  "country": "United States"
+ },
+ "reece-bellotti": {
+  "wiki": "Reece Bellotti",
+  "country": "England"
+ },
+ "reese-lynch": {},
+ "rene-santiago": {
+  "wiki": "René Santiago",
+  "country": "Puerto Rico"
+ },
+ "reymart-gaballo": {
+  "wiki": "Reymart Gaballo",
+  "country": "Philippines"
+ },
+ "ricardo-salas": {},
+ "richardson-hitchins": {
+  "wiki": "Richardson Hitchins",
+  "country": "United States"
+ },
+ "rolls": {},
+ "royston-barney-smith": {
+  "wiki": "Royston Barney-Smith",
+  "country": "England"
+ },
+ "ruiz": {},
+ "ryan-garcia": {
+  "wiki": "Ryan Garcia",
+  "country": "United States"
+ },
+ "ryan-garner": {
+  "wiki": "Ryan Garner",
+  "country": "England"
+ },
+ "ryusei-matsumoto": {},
+ "samuel-takyi": {
+  "wiki": "Samuel Takyi",
+  "country": "Ghana"
+ },
+ "sebastian-hernandez-reyes": {},
+ "serhii-bohachuk": {
+  "wiki": "Serhii Bohachuk",
+  "country": "Ukraine"
+ },
+ "shakiel-thompson": {
+  "wiki": "Shakiel Thompson",
+  "country": "England"
+ },
+ "shokichi-iwata": {
+  "wiki": "Shokichi Iwata",
+  "country": "Japan"
+ },
+ "shurretta-metcalf": {
+  "wiki": "Shurretta Metcalf",
+  "country": "United States"
+ },
+ "skye-falzon": {
+  "country": "Australia",
+  "wins": 12,
+  "losses": 2,
+  "kos": 7,
+  "stance": "Orthodox"
+ },
+ "sonny-hardy": {},
+ "stephanie-han": {
+  "wiki": "Stephanie Han",
+  "country": "United States"
+ },
+ "steven-cairns": {},
+ "takuma-inoue": {
+  "wiki": "Takuma Inoue",
+  "country": "Japan"
+ },
+ "tenshin-nasukawa": {
+  "wiki": "Tenshin Nasukawa",
+  "country": "Japan"
+ },
+ "teofimo-lopez": {
+  "wiki": "Teofimo Lopez",
+  "country": "United States"
+ },
+ "theophilus-allotey": {},
+ "thorbjorn-boudigaard": {},
+ "tom-rafferty": {},
+ "tom-skinner": {
+  "country": "England"
+ },
+ "tony-curtis": {},
+ "tony-yoka": {
+  "wiki": "Tony Yoka",
+  "country": "France"
+ },
+ "tyrone-mckenna": {
+  "country": "Northern Ireland"
+ },
+ "tyson-fury": {
+  "wiki": "Tyson Fury",
+  "country": "England"
+ },
+ "vasiliy-lomachenko": {
+  "wiki": "Vasiliy Lomachenko",
+  "country": "Ukraine"
+ },
+ "vlad-panin": {},
+ "william-zepeda": {
+  "wiki": "William Zepeda",
+  "country": "Mexico"
+ },
+ "yonnaiquer-rondon": {},
+ "yuga-ozaki": {}
+}
