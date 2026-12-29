@@ -7115,6 +7115,235 @@
   "wiki": "https://en.wikipedia.org/wiki/Ermal_Hadribeaj",
   "wins": 23
  },
+ "Femke Hermans": {
+  "born": "1990-02-05",
+  "checked": "2026-12-29",
+  "draws": 0,
+  "heightCm": 173,
+  "history": [
+   {
+    "date": "30 May 2026",
+    "method": "UD",
+    "note": "Won vacant WBC Silver female super-welterweight title",
+    "opponent": "Arlene Blencowe",
+    "place": "Hall des Expositions, Charleroi, Belgium",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "22 Nov 2024",
+    "method": "SD",
+    "note": "Lost IBF and IBO female super-welterweight titles",
+    "opponent": "Oshae Jones",
+    "place": "Corey Studios at Corey Tower, Atlanta, U.S.",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "13 Jan 2024",
+    "method": "UD",
+    "note": "",
+    "opponent": "Ester Konecna",
+    "place": "Golden Gloves Gym, Ghent, Belgium",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "11 Oct 2023",
+    "method": "MD",
+    "note": "Retained IBO female super welterweight title; Won vacant IBF female super welterweight title",
+    "opponent": "Mary Spencer",
+    "place": "Montreal Casino, Montreal, Canada",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "17 Jun 2023",
+    "method": "RTD",
+    "note": "Retained IBO female super welterweight title",
+    "opponent": "Maria Lindberg",
+    "place": "Alfasun Indoor Arena, Roosdaal, Belgium",
+    "result": "Win",
+    "round": "1 (10), 2:00"
+   },
+   {
+    "date": "11 Mar 2023",
+    "method": "KO",
+    "note": "",
+    "opponent": "Katarina Vistica",
+    "place": "Ecaussinnes, Belgium",
+    "result": "Win",
+    "round": "5 (8), 1:17"
+   },
+   {
+    "date": "16 Dec 2022",
+    "method": "UD",
+    "note": "Won vacant IBO female super welterweight title",
+    "opponent": "Mary Spencer",
+    "place": "Centre Gervais Auto, Shawinigan, Canada",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "25 Jun 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Bojana Libiszewska",
+    "place": "Rue du sceptre 1319, Ixelles, Belgium",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "2 Apr 2022",
+    "method": "KO",
+    "note": "For WBO female middleweight title",
+    "opponent": "Savannah Marshall",
+    "place": "Vertu Motors Arena, Newcastle, England",
+    "result": "Loss",
+    "round": "3 (10), 2:59"
+   },
+   {
+    "date": "17 Jul 2021",
+    "method": "KO",
+    "note": "",
+    "opponent": "Lili Jumali",
+    "place": "Stade du Heysel, Brussels, Belgium",
+    "result": "Win",
+    "round": "3 (6), 1:15"
+   },
+   {
+    "date": "5 Dec 2020",
+    "method": "UD",
+    "note": "Won inaugural European female middleweight title",
+    "opponent": "Luiza Davydova",
+    "place": "Fight Off Training Center, Wavre, Belgium",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "9 Oct 2020",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Borislava Goranova",
+    "place": "Roosdaal, Belgium",
+    "result": "Win",
+    "round": "3 (6), 1:50"
+   },
+   {
+    "date": "22 Mar 2019",
+    "method": "MD",
+    "note": "For vacant IBF female super middleweight title",
+    "opponent": "Elin Cederroos",
+    "place": "Belleheide Center, Roosdaal, Belgium",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "8 Dec 2018",
+    "method": "UD",
+    "note": "For WBA, WBC, and IBF female middleweight titles",
+    "opponent": "Claressa Shields",
+    "place": "StubHub Center, Carson, California, US",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "15 Sep 2018",
+    "method": "UD",
+    "note": "",
+    "opponent": "Ester Konecna",
+    "place": "Evenementenhal DOC, Alsemberg, Belgium",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "29 Jun 2018",
+    "method": "UD",
+    "note": "",
+    "opponent": "Florence Muthoni",
+    "place": "Belleheide Center, Roosdaal, Belgium",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "12 May 2018",
+    "method": "UD",
+    "note": "Won vacant WBO female super-middleweight title",
+    "opponent": "Nikki Adler",
+    "place": "Eisstadion, Augsburg, Germany",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "3 Mar 2018",
+    "method": "UD",
+    "note": "For vacant WBA female super-middleweight title",
+    "opponent": "Alicia Napoleon",
+    "place": "Barclays Center, New York City, New York, US",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "30 Sep 2017",
+    "method": "UD",
+    "note": "",
+    "opponent": "Ester Konecna",
+    "place": "Sportcomplex Schotte, Aalst, Belgium",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "17 Jun 2017",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Klaudia Vigh",
+    "place": "Sporthal Tempelhof, Bruges, Belgium",
+    "result": "Win",
+    "round": "2 (6)"
+   },
+   {
+    "date": "21 Jan 2017",
+    "method": "UD",
+    "note": "Won inaugural WBF International female super-middleweight title",
+    "opponent": "Borislava Goranova",
+    "place": "Asse, Belgium",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "8 Oct 2016",
+    "method": "KO",
+    "note": "Won inaugural Belgian and vacant BeNeLux female super-middleweight titles",
+    "opponent": "Elene Sikmashvili",
+    "place": "Middelkerke, Belgium",
+    "result": "Win",
+    "round": "2 (10)"
+   },
+   {
+    "date": "25 Jun 2016",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Vladislava Lopuhova",
+    "place": "Ninove, Belgium",
+    "result": "Win",
+    "round": "1 (6)"
+   },
+   {
+    "date": "23 Jan 2016",
+    "method": "UD",
+    "note": "",
+    "opponent": "Galina Gyumliyska",
+    "place": "Sportloods Waarborre, Asse, Belgium",
+    "result": "Win",
+    "round": "6"
+   }
+  ],
+  "kos": 7,
+  "losses": 5,
+  "stance": "Orthodox",
+  "wiki": "https://en.wikipedia.org/wiki/Femke_Hermans",
+  "wins": 19
+ },
  "Floyd Mayweather Jr.": {
   "born": "1977-02-24",
   "checked": "2026-12-28",
@@ -15397,6 +15626,107 @@
   "wiki": "https://en.wikipedia.org/wiki/Oscar_Collazo_%28boxer%29",
   "wins": 15
  },
+ "Oshae Jones": {
+  "born": "1998-03-01",
+  "checked": "2026-12-29",
+  "draws": 1,
+  "history": [
+   {
+    "date": "13 Jun 2026",
+    "method": "SD",
+    "note": "Retained the IBF and IBO female super-welterweight titles",
+    "opponent": "Elia Carranza",
+    "place": "Caribe Royale Resort, Orlando, Florida, U.S.",
+    "result": "Draw",
+    "round": "10"
+   },
+   {
+    "date": "25 Jul 2025",
+    "method": "SD",
+    "note": "Retained the IBF and IBO female super-welterweight titles",
+    "opponent": "Elia Carranza",
+    "place": "The Tabernacle, Atlanta, U.S.",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "22 Nov 2024",
+    "method": "SD",
+    "note": "Won the IBF and IBO female super-welterweight titles",
+    "opponent": "Femke Hermans",
+    "place": "Corey Studios at Corey Tower, Atlanta, U.S.",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "12 Jul 2024",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Simone Aparecida da Silva",
+    "place": "Overtime Elite Arena, Atlanta, Georgia, U.S.",
+    "result": "Win",
+    "round": "5 (8) 1:54"
+   },
+   {
+    "date": "29 Mar 2024",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Sonya Dreiling",
+    "place": "Overtime Elite Arena, Atlanta, Georgia, U.S.",
+    "result": "Win",
+    "round": "5 (10) 1:06"
+   },
+   {
+    "date": "10 Nov 2023",
+    "method": "TKO",
+    "note": "Won NABF female super welterweight title",
+    "opponent": "Samantha Pill",
+    "place": "2300 Arena, Philadelphia, Pennsylvania, U.S.",
+    "result": "Win",
+    "round": "1 (8) 1:39"
+   },
+   {
+    "date": "4 Aug 2023",
+    "method": "UD",
+    "note": "",
+    "opponent": "Miranda Barber",
+    "place": "Overtime Elite Arena, Atlanta, Georgia, U.S.",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "31 Mar 2023",
+    "method": "MD",
+    "note": "",
+    "opponent": "Simone Aparecida da Silva",
+    "place": "Kendal G. L. Isaacs National Gymnasium, Nassau, Bahamas",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "11 Mar 2023",
+    "method": "UD",
+    "note": "",
+    "opponent": "Dahianna Santana",
+    "place": "2300 Arena, Philadelphia, Pennsylvania, U.S.",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "10 Jun 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Sonya Dreiling",
+    "place": "Turning Stone Resort Casino, Verona, New York, U.S.",
+    "result": "Win",
+    "round": "6"
+   }
+  ],
+  "kos": 3,
+  "losses": 0,
+  "wiki": "https://en.wikipedia.org/wiki/Oshae_Jones",
+  "wins": 9
+ },
  "Quaise Khademi": {
   "born": "1994-09-03",
   "checked": "2026-12-28",
@@ -18382,6 +18712,250 @@
   "stance": "Orthodox",
   "wiki": "https://en.wikipedia.org/wiki/Stephanie_Han",
   "wins": 13
+ },
+ "Steve Rolls": {
+  "checked": "2026-12-29",
+  "draws": 0,
+  "history": [
+   {
+    "date": "7 Mar 2024",
+    "method": "KO",
+    "note": "",
+    "opponent": "Steven Butler",
+    "place": "Montreal Casino, Montreal, Quebec, Canada",
+    "result": "Loss",
+    "round": "1 (10), 1:05"
+   },
+   {
+    "date": "23 Sep 2023",
+    "method": "UD",
+    "note": "Lost IBF North American middleweight title",
+    "opponent": "Austin Williams",
+    "place": "Caribe Royale Orlando, Orlando, Florida, U.S.",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "21 Jul 2022",
+    "method": "UD",
+    "note": "Won vacant IBF North American middleweight title",
+    "opponent": "Shady Gamhour",
+    "place": "Rebel Entertainment Complex, Toronto, Ontario, Canada",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "19 Mar 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Edgar Berlanga",
+    "place": "Madison Square Garden, New York City, New York, U.S.",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "17 Dec 2021",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Christopher Brooker",
+    "place": "Bell Centre, Montreal, Quebec, Canada",
+    "result": "Win",
+    "round": "9 (10), 1:32"
+   },
+   {
+    "date": "28 Jan 2020",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Gilberto Pereira dos Santos",
+    "place": "Danforth Music Hall, Toronto, Ontario, Canada",
+    "result": "Win",
+    "round": "4 (12), 2:00"
+   },
+   {
+    "date": "8 Jun 2019",
+    "method": "KO",
+    "note": "",
+    "opponent": "Gennady Golovkin",
+    "place": "Madison Square Garden, New York City, New York, U.S.",
+    "result": "Loss",
+    "round": "4 (12), 2:09"
+   },
+   {
+    "date": "15 Dec 2018",
+    "method": "UD",
+    "note": "Won vacant USBA middleweight title",
+    "opponent": "KeAndrae Leatherwood",
+    "place": "Coca-Cola Coliseum, Toronto, Ontario, Canada",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "18 Apr 2018",
+    "method": "UD",
+    "note": "",
+    "opponent": "Damian Ezequiel Bonelli",
+    "place": "Fairmont Royal York, Toronto, Ontario, Canada",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "28 Oct 2017",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Andrik Saralegui",
+    "place": "Foxwoods Resort Casino, Ledyard, Connecticut, U.S.",
+    "result": "Win",
+    "round": "3 (8), 2:17"
+   },
+   {
+    "date": "9 Jun 2017",
+    "method": "SD",
+    "note": "",
+    "opponent": "Demond Nicholson",
+    "place": "Turning Stone Resort Casino, Verona, New York, U.S.",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "16 Dec 2016",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Attila Koros",
+    "place": "Amphithéâtre Cogeco, Trois-Rivières, Quebec, Canada",
+    "result": "Win",
+    "round": "3 (8), 2:55"
+   },
+   {
+    "date": "3 Jun 2016",
+    "method": "RTD",
+    "note": "",
+    "opponent": "Emmanuel Sanchez",
+    "place": "Resorts World Casino, New York City, New York, U.S.",
+    "result": "Win",
+    "round": "5 (8), 3:00"
+   },
+   {
+    "date": "11 Dec 2015",
+    "method": "TKO",
+    "note": "Won vacant NABF super welterweight title",
+    "opponent": "Steed Woodall",
+    "place": "Bayou Event Center, Houston, Texas, U.S.",
+    "result": "Win",
+    "round": "4 (8), 2:26"
+   },
+   {
+    "date": "19 Sep 2015",
+    "method": "UD",
+    "note": "",
+    "opponent": "Tyi Edmonds",
+    "place": "Resorts World Casino, New York City, New York, U.S.",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "20 Mar 2015",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Jozsef Kormany",
+    "place": "Shaw Conference Centre, Edmonton, Alberta, Canada",
+    "result": "Win",
+    "round": "3 (6), 0:35"
+   },
+   {
+    "date": "31 May 2014",
+    "method": "UD",
+    "note": "",
+    "opponent": "Norbert Szekeres",
+    "place": "Vaudreuil Arena, Vaudreuil-Dorion, Quebec, Canada",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "8 Mar 2014",
+    "method": "UD",
+    "note": "",
+    "opponent": "Jaudiel Zepeda",
+    "place": "Lions Arena, Spryfield, Nova Scotia, Canada",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "26 Oct 2013",
+    "method": "KO",
+    "note": "",
+    "opponent": "Emmanuel Guzman",
+    "place": "Zone Portuaire, Saguenay, Quebec, Canada",
+    "result": "Win",
+    "round": "5 (6), 1:41"
+   },
+   {
+    "date": "24 Aug 2013",
+    "method": "UD",
+    "note": "",
+    "opponent": "Gyorgy Marosi",
+    "place": "Africville Park, Halifax, Nova Scotia, Canada",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "21 Jun 2013",
+    "method": "KO",
+    "note": "",
+    "opponent": "Ferenc Zold",
+    "place": "CCSE Maisonneuve, Montreal, Quebec, Canada",
+    "result": "Win",
+    "round": "4 (6), 0:24"
+   },
+   {
+    "date": "26 Apr 2013",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Tim Valdez",
+    "place": "World Trade and Convention Centre, Halifax, Nova Scotia, Canada",
+    "result": "Win",
+    "round": "3 (4), 2:02"
+   },
+   {
+    "date": "22 Mar 2013",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Simon Ruvalcaba",
+    "place": "Ogden Marriott, Ogden, Utah, U.S.",
+    "result": "Win",
+    "round": "4 (4), 1:07"
+   },
+   {
+    "date": "8 Feb 2013",
+    "method": "UD",
+    "note": "",
+    "opponent": "Ahmad Selemani",
+    "place": "Bell Centre, Montreal, Quebec, Canada",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "2 Jun 2012",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Matt Heim",
+    "place": "Shediac Multi-Purpose Centre, Shediac, New Brunswick, Canada",
+    "result": "Win",
+    "round": "1 (4), 1:41"
+   },
+   {
+    "date": "8 Apr 2011",
+    "method": "UD",
+    "note": "",
+    "opponent": "Paul Bzdel",
+    "place": "Shaw Conference Centre, Edmonton, Alberta, Canada",
+    "result": "Win",
+    "round": "4"
+   }
+  ],
+  "kos": 12,
+  "losses": 4,
+  "wiki": "https://en.wikipedia.org/wiki/Steve_Rolls",
+  "wins": 22
  },
  "Takuma Inoue": {
   "born": "1995-12-26",

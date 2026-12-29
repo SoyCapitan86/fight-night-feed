@@ -366,10 +366,11 @@
   "country": "Thailand",
   "channels": [],
   "start": "2027-01-02T11:00",
-  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed.",
+  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter streams it as pay-per-view, with coverage advertised from 14:00 UK time.",
   "sources": [
    "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
-   "https://schedule.fightnews.com/"
+   "https://schedule.fightnews.com/",
+   "https://sports.yahoo.com/boxing/articles/floyd-mayweather-vs-matty-floyd-183723143.html"
   ],
   "bouts": [
    {
@@ -433,7 +434,8 @@
    {
     "red": "Jan Paul Rivera",
     "blue": "TBA",
-    "rounds": 10
+    "rounds": 10,
+    "weight": "Featherweight"
    },
    {
     "red": "Shurretta Metcalf",
@@ -445,12 +447,14 @@
    {
     "red": "Juanmita Lopez",
     "blue": "Mario Hernandez",
-    "rounds": 8
+    "rounds": 8,
+    "weight": "Super flyweight"
    },
    {
     "red": "Alexis Chaparro",
     "blue": "Daine Smikle",
-    "rounds": 8
+    "rounds": 8,
+    "weight": "Middleweight"
    }
   ]
  },
@@ -466,11 +470,13 @@
    }
   ],
   "promotion": "Queensberry",
-  "status": "postponed",
-  "note": "Postponed after Ryan Garner was injured. A new date hasn't been announced.",
+  "status": "cancelled",
+  "note": "Cancelled after Ryan Garner was injured. A new date hasn't been announced.",
   "sources": [
    "https://sports.yahoo.com/boxing/articles/garners-title-defence-against-dickens-155408603.html",
-   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/"
+   "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
+   "https://middleeasy.com/boxing/ryan-garner-injury-jazza-dickens-january9-show-cancelled/",
+   "https://www.fightbookmma.com/ryan-garner-jazza-dickens-bournemouth-canceled/"
   ],
   "bouts": [
    {
@@ -531,12 +537,12 @@
    }
   ],
   "start": "2027-01-16T19:00",
-  "note": "Sources disagree on Sulaimaan's and Rafferty's opponents, so both are shown as TBA.",
   "sources": [
    "https://www.wheresthematch.com/live-boxing-on-tv/",
    "https://boxingnext.com/fights/molly-mccann-vs-chloe-watson/",
    "https://www.boxingscene.com/schedule",
-   "https://schedule.fightnews.com/"
+   "https://schedule.fightnews.com/",
+   "https://schedule.fightmag.com/events/molly-mccann-vs-chloe-watson/"
   ],
   "bouts": [
    {
@@ -556,13 +562,28 @@
    },
    {
     "red": "Ibraheem Sulaimaan",
-    "blue": "TBA",
+    "blue": "Colm Murphy",
     "weight": "Super featherweight",
-    "title": "WBA International title"
+    "title": "WBA International title",
+    "rounds": 10
    },
    {
     "red": "Tom Rafferty",
-    "blue": "TBA"
+    "blue": "Troy Coleman",
+    "weight": "Middleweight",
+    "rounds": 8
+   },
+   {
+    "red": "Harley Burrows",
+    "blue": "TBA",
+    "weight": "Middleweight",
+    "rounds": 6
+   },
+   {
+    "red": "Conner Tudsbury",
+    "blue": "TBA",
+    "weight": "Cruiserweight",
+    "rounds": 6
    }
   ]
  },
@@ -578,10 +599,11 @@
    }
   ],
   "promotion": "Misfits Mania 2",
-  "note": "Influencer boxing. More bouts are being added, and it hasn't been confirmed whether it costs extra on DAZN.",
+  "note": "Influencer boxing. It hasn't been confirmed whether it costs extra on DAZN.",
   "sources": [
    "https://news.bet365.com/en-gb/article/misfits-mania-2-all-you-need-to-know/2026121412023985820",
-   "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro"
+   "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro",
+   "https://schedule.fightmag.com/events/misfits-mania-2-angry-ginge-vs-gymskin/"
   ],
   "bouts": [
    {
@@ -607,8 +629,52 @@
     "red": "PK Humble",
     "blue": "Jordan McCann",
     "weight": "Heavyweight"
+   },
+   {
+    "red": "Young Bob",
+    "blue": "Jack Roworth"
+   },
+   {
+    "red": "Ibiza Final Boss",
+    "blue": "Ryan Pownall"
+   },
+   {
+    "red": "Jade Jones",
+    "blue": "Nicole Schaefer",
+    "weight": "Super middleweight",
+    "title": "MFB title",
+    "women": true
+   },
+   {
+    "red": "Vic Santoro",
+    "blue": "African Child"
+   },
+   {
+    "red": "Nitboy and Kane West",
+    "blue": "Mo Deen",
+    "title": "Two against one"
+   },
+   {
+    "red": "Pieface",
+    "blue": "Tobey Will DoIt"
+   },
+   {
+    "red": "Carla Jade",
+    "blue": "Erika Night",
+    "weight": "Lightweight",
+    "title": "MFB title",
+    "women": true
+   },
+   {
+    "red": "Warren Spencer",
+    "blue": "TBA"
+   },
+   {
+    "red": "Adam Brooks",
+    "blue": "Rants N Bants"
    }
-  ]
+  ],
+  "start": "2027-01-23T19:00"
  },
  {
   "date": "2027-01-23",
@@ -699,7 +765,9 @@
   "mainWalk": "2027-01-29T03:30",
   "sources": [
    "https://boxingnext.com/fights/",
-   "https://fightersweekly.com/fight-schedule/boxing/"
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://www.fightmag.com/khataev-vs-gallegos-headlines-in-montreal-in-january/",
+   "https://fightnews.com/khataev-vs-gallegos-eye-of-the-tiger-promises-fireworks-to-kick-off-2027/201694"
   ],
   "bouts": [
    {
@@ -710,15 +778,41 @@
     "title": "NABF title"
    },
    {
-    "red": "Fendero",
-    "blue": "Green",
+    "red": "Moreno Fendero",
+    "blue": "Ian Green",
     "weight": "Super middleweight",
-    "title": "WBC Continental title"
+    "title": "WBC Continental Americas title"
    },
    {
-    "red": "Guerrero",
-    "blue": "Rolls",
+    "red": "Christopher Guerrero",
+    "blue": "Steve Rolls",
     "weight": "150 lb catchweight"
+   },
+   {
+    "red": "Mehmet Unal",
+    "blue": "TBA",
+    "weight": "Light heavyweight",
+    "title": "WBC Continental Americas title"
+   },
+   {
+    "red": "Thomas Chabot",
+    "blue": "TBA",
+    "weight": "Super featherweight"
+   },
+   {
+    "red": "Wyatt Sanford",
+    "blue": "TBA",
+    "weight": "Lightweight"
+   },
+   {
+    "red": "Keven Beausejour",
+    "blue": "TBA",
+    "weight": "Light heavyweight"
+   },
+   {
+    "red": "Keoma Ali",
+    "blue": "TBA",
+    "weight": "Super featherweight"
    }
   ]
  },
@@ -768,15 +862,17 @@
   "channels": [
    {
     "id": "dazn",
-    "ppv": false
+    "ppv": true
    }
   ],
   "promotion": "Queensberry",
-  "start": "2027-01-30T18:00",
+  "start": "2027-01-30T19:00",
   "sources": [
    "https://www.fightmag.com/harry-powell-vs-jake-goodwin-added-to-dubois-parker-undercard/",
    "https://dave.sport/news/dubois-parker-undercard-powell-goodwinn/",
-   "https://boxingnext.com/fights/daniel-dubois-vs-joseph-parker/"
+   "https://boxingnext.com/fights/daniel-dubois-vs-joseph-parker/",
+   "https://www.dazn.com/en-US/news/boxing/daniel-dubois-vs-joseph-parker-confirmed-date-wbo-world-heavyweight-title/1m8gqgtb46uoq116e9uzj9h114",
+   "https://schedule.fightmag.com/events/daniel-dubois-vs-joseph-parker/"
   ],
   "bouts": [
    {
@@ -806,19 +902,35 @@
    {
     "red": "Jack Turner",
     "blue": "TBA",
-    "weight": "Middleweight"
+    "weight": "Bantamweight",
+    "rounds": 8
    },
    {
     "red": "Lewis Richardson",
     "blue": "TBA",
-    "weight": "Middleweight"
+    "weight": "Middleweight",
+    "rounds": 8
    },
    {
     "red": "Billy Deniz",
     "blue": "TBA",
-    "weight": "Super middleweight"
+    "weight": "Super middleweight",
+    "rounds": 6
+   },
+   {
+    "red": "Stephen Clarke",
+    "blue": "TBA",
+    "weight": "Middleweight",
+    "rounds": 8
+   },
+   {
+    "red": "Oliver Jones",
+    "blue": "TBA",
+    "weight": "Super lightweight",
+    "rounds": 4
    }
-  ]
+  ],
+  "note": "DAZN's own announcement calls it a pay-per-view. No price has been published. One source gives an 18:00 start."
  },
  {
   "date": "2027-01-30",
@@ -869,13 +981,31 @@
   "note": "Doors open at 18:00.",
   "sources": [
    "https://boxingnext.com/fights/harlem-eubank-vs-greg-outlaw/",
-   "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro"
+   "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro",
+   "https://www.fightmag.com/three-fights-set-for-eubank-vs-outlaw-undercard/"
   ],
   "bouts": [
    {
     "red": "Harlem Eubank",
     "blue": "Greg Outlaw",
-    "weight": "Welterweight"
+    "weight": "Welterweight",
+    "rounds": 10
+   },
+   {
+    "red": "Niall Brown",
+    "blue": "Germaine Brown",
+    "weight": "Super middleweight"
+   },
+   {
+    "red": "Matty Harris",
+    "blue": "Harvey Dykes",
+    "weight": "Heavyweight"
+   },
+   {
+    "red": "Aaron Prospere",
+    "blue": "Connor Gray",
+    "weight": "Super lightweight",
+    "title": "English title"
    }
   ]
  },
@@ -894,7 +1024,8 @@
   "start": "2027-02-06T02:00",
   "mainWalk": "2027-02-06T04:00",
   "sources": [
-   "https://boxingnext.com/fights/richardson-hitchins-vs-julian-rodriguez/"
+   "https://boxingnext.com/fights/richardson-hitchins-vs-julian-rodriguez/",
+   "https://www.fightbookmma.com/zuffa-boxing-16-hitchins-rodriguez-atlantic-city/"
   ],
   "bouts": [
    {
@@ -910,9 +1041,42 @@
     "rounds": 10
    },
    {
-    "red": "Katzourakis",
-    "blue": "Ruiz",
-    "weight": "Middleweight"
+    "red": "Andreas Katzourakis",
+    "blue": "Leo Ruiz",
+    "weight": "Middleweight",
+    "rounds": 10
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "venue": "AVA Amphitheater at Casino Del Sol",
+  "city": "Tucson",
+  "country": "United States",
+  "channels": [],
+  "promotion": "Most Valuable Promotions",
+  "start": "2027-02-06T02:00",
+  "note": "No UK broadcaster has been confirmed.",
+  "sources": [
+   "https://www.mostvaluablepromotions.com/us-olympic-medalist-oshae-jones-faces-femke-hermans-in-world-title-unification-rematch-headlining-most-valuable-promotions-mvpw-08-on-friday-february-5-at-ava-amphitheater-at-casino-del-sol/",
+   "https://schedule.fightmag.com/events/oshae-jones-vs-femke-hermans/"
+  ],
+  "bouts": [
+   {
+    "red": "Oshae Jones",
+    "blue": "Femke Hermans",
+    "weight": "Super welterweight",
+    "rounds": 10,
+    "title": "IBF and vacant WBC titles",
+    "women": true
+   },
+   {
+    "red": "Melissa Mortensen",
+    "blue": "Reina Tellez",
+    "weight": "Super bantamweight",
+    "rounds": 10,
+    "title": "WBA title",
+    "women": true
    }
   ]
  },
@@ -932,7 +1096,8 @@
   "sources": [
    "https://boxingnext.com/fights/moses-itauma-vs-arslanbek-makhmudov/",
    "https://globalboxingnews.co.uk/events/moses-itauma-vs-arslanbek-makhmudov-2027-02-06",
-   "https://fightersweekly.com/fight-schedule/boxing/"
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://schedule.fightmag.com/events/moses-itauma-vs-arslanbek-makhmudov/"
   ],
   "bouts": [
    {
@@ -965,21 +1130,28 @@
     "red": "Tony Curtis",
     "blue": "Matt McHale",
     "weight": "Super flyweight",
-    "rounds": 12
+    "rounds": 12,
+    "title": "Vacant British and Commonwealth titles"
    },
    {
     "red": "Harvey Smith",
     "blue": "Quaise Khademi",
     "weight": "Bantamweight",
-    "rounds": 12
+    "rounds": 12,
+    "title": "British and Commonwealth titles"
    },
    {
     "red": "Arbnor Jashari",
     "blue": "Sonny Hardy",
     "weight": "Super featherweight",
     "rounds": 8
+   },
+   {
+    "red": "Zayn Ahmed",
+    "blue": "Billy Goodall"
    }
-  ]
+  ],
+  "start": "2027-02-06T19:00"
  },
  {
   "date": "2027-02-06",
@@ -1082,7 +1254,7 @@
  },
  {
   "date": "2027-02-20",
-  "venue": "Don Haskins Center",
+  "venue": "GECU Arena",
   "city": "El Paso",
   "country": "United States",
   "channels": [
@@ -1091,9 +1263,10 @@
     "ppv": false
    }
   ],
-  "note": "The UK start time hasn't been confirmed.",
   "sources": [
-   "https://boxingnext.com/fights/caroline-dubois-vs-stephanie-han/"
+   "https://boxingnext.com/fights/caroline-dubois-vs-stephanie-han/",
+   "https://www.skysports.com/watch/boxing-on-sky",
+   "https://www.mostvaluablepromotions.com/mvpw-09-caroline-dubois-vs-stephanie-han-el-paso-february-20/"
   ],
   "bouts": [
    {
@@ -1104,19 +1277,28 @@
     "title": "WBC, WBO and WBA titles",
     "women": true
    }
-  ]
+  ],
+  "start": "2027-02-20T19:00",
+  "promotion": "Most Valuable Promotions",
+  "mainWalk": "2027-02-20T22:00"
  },
  {
   "date": "2027-02-27",
   "venue": "Copper Box Arena",
   "city": "London",
   "country": "England",
-  "channels": [],
+  "channels": [
+   {
+    "id": "sky",
+    "ppv": false
+   }
+  ],
   "promotion": "Zuffa Boxing",
-  "note": "The UK channel hasn't been confirmed. Other Zuffa Boxing cards are listed on Sky Sports.",
+  "note": "Opponents and the start time haven't been announced.",
   "sources": [
    "https://fightersweekly.com/fight-schedule/boxing/",
-   "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/"
+   "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/",
+   "https://www.skysports.com/boxing/news/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february"
   ],
   "bouts": [
    {
@@ -1128,6 +1310,26 @@
     "red": "Johnny Fisher",
     "blue": "TBA",
     "weight": "Heavyweight"
+   },
+   {
+    "red": "Lucas Roehrig",
+    "blue": "TBA",
+    "weight": "Cruiserweight"
+   },
+   {
+    "red": "Kayla Allen",
+    "blue": "TBA",
+    "women": true
+   },
+   {
+    "red": "Vinnie Kemp",
+    "blue": "TBA",
+    "weight": "Middleweight"
+   },
+   {
+    "red": "Fred Pullen",
+    "blue": "TBA",
+    "weight": "Lightweight"
    }
   ]
  },
