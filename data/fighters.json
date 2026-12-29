@@ -7,7 +7,13 @@
   "wiki": "Adelaida Ruiz",
   "country": "United States"
  },
+ "akane-fujiwara": {
+  "country": "Japan"
+ },
  "albert-gonzalez": {},
+ "alex-santisima-jr": {
+  "country": "Philippines"
+ },
  "alexis-chaparro": {},
  "alistair-overeem": {
   "country": "Netherlands"
@@ -282,6 +288,9 @@
   "wiki": "Junto Nakatani",
   "country": "Japan"
  },
+ "kantaro-juri": {
+  "country": "Japan"
+ },
  "katzourakis": {},
  "kazuto-ioka": {
   "wiki": "Kazuto Ioka",
@@ -290,6 +299,9 @@
  "kell-brook": {
   "wiki": "Kell Brook",
   "country": "England"
+ },
+ "kenshin-yura": {
+  "country": "Japan"
  },
  "kosuke-tomioka": {},
  "krystal-rosado": {},
@@ -399,6 +411,9 @@
  },
  "owen-cooper": {},
  "paddy-walsh": {},
+ "peeyalux-sanpokang": {
+  "country": "Thailand"
+ },
  "pk-humble": {},
  "quaise-khademi": {
   "wiki": "Quaise Khademi",
@@ -427,6 +442,9 @@
   "country": "United States"
  },
  "rolls": {},
+ "romer-pinili": {
+  "country": "Philippines"
+ },
  "royston-barney-smith": {
   "wiki": "Royston Barney-Smith",
   "country": "England"
@@ -439,6 +457,9 @@
  "ryan-garner": {
   "wiki": "Ryan Garner",
   "country": "England"
+ },
+ "ryusei-baba": {
+  "country": "Japan"
  },
  "ryusei-matsumoto": {},
  "samuel-takyi": {
@@ -515,5 +536,9 @@
   "country": "Mexico"
  },
  "yonnaiquer-rondon": {},
- "yuga-ozaki": {}
+ "yuga-ozaki": {},
+ "yukinori-oguni": {
+  "wiki": "Yukinori Oguni",
+  "country": "Japan"
+ }
 }

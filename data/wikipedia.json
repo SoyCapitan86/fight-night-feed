@@ -20094,5 +20094,313 @@
   "stance": "Southpaw",
   "wiki": "https://en.wikipedia.org/wiki/William_Zepeda",
   "wins": 34
+ },
+ "Yukinori Oguni": {
+  "born": "1988-05-19",
+  "checked": "2026-12-29",
+  "draws": 3,
+  "heightCm": 171,
+  "history": [
+   {
+    "date": "16 Aug 2026",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Alex Santisima Jr.",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Loss",
+    "round": "8 (10), 1:08"
+   },
+   {
+    "date": "3 Apr 2026",
+    "method": "UD",
+    "note": "",
+    "opponent": "Marlon Tapales",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "1 Oct 2025",
+    "method": "UD",
+    "note": "",
+    "opponent": "Chainoi Worawut",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "20 May 2025",
+    "method": "TKO",
+    "note": "For WBO Asia Pacific super bantamweight title",
+    "opponent": "Subaru Murata",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Loss",
+    "round": "6 (12), 1:42"
+   },
+   {
+    "date": "10 Apr 2025",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Jon Jon Estrada",
+    "place": "Elorde Sports Complex, Parañaque, Philippines",
+    "result": "Win",
+    "round": "1 (8)"
+   },
+   {
+    "date": "13 Oct 2024",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Filipus Nghitumbwa",
+    "place": "Yokohama Budokan, Yokohama, Japan",
+    "result": "Loss",
+    "round": "1 (8), 2:23"
+   },
+   {
+    "date": "12 Oct 2023",
+    "method": "TD",
+    "note": "TD: Oguni cut from an accidental head clash",
+    "opponent": "John Riel Casimero",
+    "place": "Ariake Arena, Tokyo, Japan",
+    "result": "Draw",
+    "round": "4 (10), 0:27"
+   },
+   {
+    "date": "20 May 2022",
+    "method": "TD",
+    "note": "",
+    "opponent": "Keita Kurihara",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Draw",
+    "round": "4 (10), 2:40"
+   },
+   {
+    "date": "8 May 2019",
+    "method": "UD",
+    "note": "",
+    "opponent": "Sukpraserd Ponpitak",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "1 Dec 2018",
+    "method": "KO",
+    "note": "",
+    "opponent": "Arega Yunian",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "4 (8), 2:25"
+   },
+   {
+    "date": "13 Sep 2017",
+    "method": "TKO",
+    "note": "Lost IBF super bantamweight title",
+    "opponent": "Ryosuke Iwasa",
+    "place": "EDION Arena Osaka, Osaka, Japan",
+    "result": "Loss",
+    "round": "6 (12), 2:16"
+   },
+   {
+    "date": "31 Dec 2016",
+    "method": "UD",
+    "note": "Won IBF super bantamweight title",
+    "opponent": "Jonathan Guzmán",
+    "place": "Shimazu Arena, Kyoto, Japan",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "2 Sep 2016",
+    "method": "KO",
+    "note": "",
+    "opponent": "JP Macadumpis",
+    "place": "Shinjuku FACE, Tokyo, Japan",
+    "result": "Win",
+    "round": "1 (8)"
+   },
+   {
+    "date": "19 Apr 2016",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Pipat Chaiporn",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "5 (10)"
+   },
+   {
+    "date": "17 Dec 2015",
+    "method": "KO",
+    "note": "",
+    "opponent": "Atikun Salaoklang",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "2 (8)"
+   },
+   {
+    "date": "6 Dec 2014",
+    "method": "UD",
+    "note": "Retained Japanese super bantamweight title",
+    "opponent": "Taiki Minamoto",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "16 Apr 2015",
+    "method": "MD",
+    "note": "Retained Japanese super bantamweight title",
+    "opponent": "Gakuya Furuhashi",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Draw",
+    "round": "10"
+   },
+   {
+    "date": "6 Dec 2014",
+    "method": "UD",
+    "note": "Won vacant Japanese super bantamweight title",
+    "opponent": "Yasutaka Ishimoto",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "(10)"
+   },
+   {
+    "date": "28 Jul 2014",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Nunchanuthorn Kasemthanaboon",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "4 (10)"
+   },
+   {
+    "date": "11 Jan 2014",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Yuki Fujimoto",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "8 (10)"
+   },
+   {
+    "date": "5 Oct 2013",
+    "method": "UD",
+    "note": "",
+    "opponent": "Yuki Iwasaki",
+    "place": "Korakuen Hall, Tokyo, Japan",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "10 Mar 2013",
+    "method": "RTD",
+    "note": "Lost OPBF super bantamweight title",
+    "opponent": "Shingo Wake",
+    "place": "Sambo Hall, Kobe, Japan",
+    "result": "Loss",
+    "round": "10 (12), 3:00"
+   },
+   {
+    "date": "18 Nov 2012",
+    "method": "SD",
+    "note": "Retained OPBF super bantamweight title",
+    "opponent": "Roli Gasca",
+    "place": "Sambo Hall, Kobe, Japan",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "14 Jul 2012",
+    "method": "UD",
+    "note": "Retained OPBF super bantamweight title",
+    "opponent": "Masaaki Serie",
+    "place": "Harmony Hall, Ako, Japan",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "18 Mar 2012",
+    "method": "TD",
+    "note": "Retained OPBF super bantamweight title",
+    "opponent": "Hiromasa Ohashi",
+    "place": "Aioi Hall, Ako, Japan",
+    "result": "Win",
+    "round": "9 (12), 0:21"
+   },
+   {
+    "date": "3 Nov 2011",
+    "method": "UD",
+    "note": "Won OPBF super bantamweight title",
+    "opponent": "Roli Gasca",
+    "place": "Sambo Hall, Ako, Japan",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "21 May 2011",
+    "method": "UD",
+    "note": "",
+    "opponent": "Yudai Matsumoto",
+    "place": "Central Gym, Kobe, Japan",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "16 Jan 2011",
+    "method": "UD",
+    "note": "",
+    "opponent": "Thaweechok Soseetha",
+    "place": "Sambo Hall, Ako, Japan",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "10 Oct 2010",
+    "method": "UD",
+    "note": "",
+    "opponent": "Eric Rapada",
+    "place": "Kobe Fashion Mart, Kobe, Japan",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "2 May 2010",
+    "method": "UD",
+    "note": "",
+    "opponent": "Gedeon Amba",
+    "place": "Sangyo Hall, Akashi, Japan",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "21 Feb 2010",
+    "method": "RTD",
+    "note": "",
+    "opponent": "Koki Saka",
+    "place": "IMP Hall, Osaka, Japan",
+    "result": "Win",
+    "round": "2 (4), 3:00"
+   },
+   {
+    "date": "8 Nov 2009",
+    "method": "KO",
+    "note": "",
+    "opponent": "Thanachot Panyarsung",
+    "place": "City Sogo Gym, Takasago, Japan",
+    "result": "Win",
+    "round": "3 (6)"
+   }
+  ],
+  "kos": 9,
+  "losses": 5,
+  "nickname": "Meteor of Ako",
+  "photo": {
+   "credit": "角海老宝石ボクシングジム",
+   "licence": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E5%9C%8B_%E4%BB%A5%E8%BC%89.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%E5%B0%8F%E5%9C%8B_%E4%BB%A5%E8%BC%89.jpg/500px-%E5%B0%8F%E5%9C%8B_%E4%BB%A5%E8%BC%89.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "reachCm": 177,
+  "wiki": "https://en.wikipedia.org/wiki/Yukinori_Oguni",
+  "wins": 24
  }
 }
