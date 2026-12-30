@@ -14,6 +14,7 @@
   "country": "United States"
  },
  "african-child": {},
+ "ahmad-el-ahmad": {},
  "akane-fujiwara": {
   "country": "Japan"
  },
@@ -30,6 +31,10 @@
   "country": "Puerto Rico"
  },
  "andreas-katzourakis": {},
+ "andrew-cain": {
+  "wiki": "Andrew Cain (boxer)",
+  "country": "England"
+ },
  "andrew-moloney": {
   "wiki": "Andrew Moloney",
   "country": "Australia"
@@ -71,6 +76,17 @@
   "country": "Canada"
  },
  "arvin-magramo": {},
+ "avery-martin-duval": {
+  "wins": 17,
+  "losses": 0,
+  "kos": 9,
+  "draws": 1
+ },
+ "azaad-nasir": {},
+ "azat-hovhannisyan": {
+  "wiki": "Azat Hovhannisyan",
+  "country": "Armenia"
+ },
  "ben-crocker": {
   "wiki": "Ben Crocker (boxer)",
   "country": "Wales"
@@ -157,6 +173,7 @@
   "wiki": "Constantin Ursu",
   "country": "England"
  },
+ "cristinel-costel-mazareanu": {},
  "cristobal-lorente": {},
  "daigo-higa": {
   "wiki": "Daigo Higa",
@@ -170,6 +187,8 @@
   "wiki": "Daniel Dubois",
   "country": "England"
  },
+ "daniel-garcia": {},
+ "dao-atthapon-srimueang": {},
  "dean-schneider": {},
  "deji-olatunji": {
   "country": "England"
@@ -178,11 +197,20 @@
   "wiki": "Devin Haney",
   "country": "United States"
  },
+ "duke-ragan": {
+  "wiki": "Duke Ragan",
+  "country": "United States"
+ },
+ "dzmitry-asanau": {
+  "wiki": "Dzmitry Asanau",
+  "country": "Belarus"
+ },
  "edgar-berlanga": {
   "wiki": "Edgar Berlanga",
   "country": "United States"
  },
  "elise-soto": {},
+ "emir-erkinbekov": {},
  "erick-rosa": {},
  "erika-night": {},
  "ermal-hadribeaj": {
@@ -190,6 +218,7 @@
   "country": "Albania"
  },
  "errol-zimmerman": {},
+ "fabian-guzman": {},
  "femke-hermans": {
   "wiki": "Femke Hermans"
  },
@@ -204,6 +233,8 @@
   "losses": 4,
   "kos": 7
  },
+ "gloria-munguilla": {},
+ "grant-flores": {},
  "greg-outlaw": {
   "country": "United States",
   "wins": 19,
@@ -226,6 +257,7 @@
   "heightCm": 173
  },
  "harley-burrows": {},
+ "harley-collison": {},
  "harry-powell": {
   "wins": 8,
   "losses": 0,
@@ -250,6 +282,11 @@
   "country": "Romania"
  },
  "itati-zuleta-perrogon": {},
+ "ivica-bacurin": {},
+ "jack-catterall": {
+  "wiki": "Jack Catterall",
+  "country": "England"
+ },
  "jack-roworth": {},
  "jack-turner": {
   "wins": 14,
@@ -296,7 +333,14 @@
   "country": "England"
  },
  "jean-carlos-vargas": {},
+ "jerryanis-morales": {},
  "jesus-ramos": {},
+ "jhon-orobio": {
+  "country": "Colombia",
+  "wins": 20,
+  "losses": 0,
+  "kos": 18
+ },
  "joe-cordina": {
   "wiki": "Joe Cordina",
   "country": "Wales"
@@ -320,6 +364,7 @@
   "wiki": "Jordan Thompson (boxer)",
   "country": "England"
  },
+ "jorge-chavez": {},
  "joseph-parker": {
   "wiki": "Joseph Parker",
   "country": "New Zealand"
@@ -329,6 +374,7 @@
   "wiki": "Josh Kelly (boxer)",
   "country": "England"
  },
+ "juan-hernandez-martinez": {},
  "juanmita-lopez": {},
  "julian-rodriguez": {},
  "junto-nakatani": {
@@ -343,6 +389,7 @@
   "wiki": "Kazuto Ioka",
   "country": "Japan"
  },
+ "keisuke-ozawa": {},
  "kell-brook": {
   "wiki": "Kell Brook",
   "country": "England"
@@ -396,13 +443,26 @@
   "draws": 1,
   "kos": 3
  },
+ "lucas-esonga-ashira": {},
  "lucas-roehrig": {},
  "manuel-gallegos": {},
+ "marian-buchanec": {},
  "mario-hernandez": {},
+ "mario-lavegar": {
+  "wins": 7,
+  "losses": 3,
+  "kos": 5
+ },
+ "mark-anthony-burias": {
+  "wins": 6,
+  "losses": 5,
+  "kos": 3
+ },
  "martin-bakole": {
   "wiki": "Martin Bakole",
   "country": "DR Congo"
  },
+ "martin-gruy": {},
  "martyn-ford": {
   "country": "England"
  },
@@ -454,10 +514,12 @@
   "losses": 0,
   "kos": 11
  },
+ "morten-givskov": {},
  "moses-itauma": {
   "wiki": "Moses Itauma",
   "country": "England"
  },
+ "my-mate-nate": {},
  "naoya-inoue": {
   "wiki": "Naoya Inoue",
   "country": "Japan"
@@ -471,10 +533,17 @@
   "wiki": "Nick Ball (boxer)",
   "country": "England"
  },
+ "nickenson-denis": {
+  "wins": 3,
+  "losses": 0,
+  "kos": 3
+ },
  "nicole-schaefer": {},
  "nitboy-and-kane-west": {},
+ "noah-furberg-henriksen": {},
  "olexandr-streltsov": {},
  "oliver-jones": {},
+ "omar-trinidad": {},
  "oscar-collazo": {
   "wiki": "Oscar Collazo (boxer)",
   "country": "Puerto Rico"
@@ -495,6 +564,10 @@
  },
  "owen-cooper": {},
  "paddy-walsh": {},
+ "pat-brown": {
+  "wiki": "Patrick Brown (boxer)",
+  "country": "England"
+ },
  "peeyalux-sanpokang": {
   "country": "Thailand"
  },
@@ -530,6 +603,10 @@
   "wiki": "Richardson Hitchins",
   "country": "United States"
  },
+ "robin-safar": {
+  "wiki": "Robin Sirwan Safar",
+  "country": "Sweden"
+ },
  "romer-pinili": {
   "country": "Philippines"
  },
@@ -550,11 +627,13 @@
   "country": "Japan"
  },
  "ryusei-matsumoto": {},
+ "sa-rai-brown-el": {},
  "samuel-takyi": {
   "wiki": "Samuel Takyi",
   "country": "Ghana"
  },
  "sebastian-hernandez-reyes": {},
+ "seiran-engel": {},
  "serhii-bohachuk": {
   "wiki": "Serhii Bohachuk",
   "country": "Ukraine"
@@ -579,6 +658,11 @@
   "stance": "Orthodox"
  },
  "sonny-hardy": {},
+ "sota-nakayama": {
+  "wins": 1,
+  "losses": 0,
+  "kos": 1
+ },
  "stephanie-han": {
   "wiki": "Stephanie Han",
   "country": "United States"
@@ -596,6 +680,7 @@
   "wiki": "Takuma Inoue",
   "country": "Japan"
  },
+ "tayo-ricci": {},
  "tenshin-nasukawa": {
   "wiki": "Tenshin Nasukawa",
   "country": "Japan"
@@ -604,6 +689,7 @@
   "wiki": "Teofimo Lopez",
   "country": "United States"
  },
+ "teruki-suzuki": {},
  "theophilus-allotey": {},
  "thomas-chabot": {
   "wins": 13,
@@ -611,6 +697,7 @@
   "kos": 8
  },
  "thorbjorn-boudigaard": {},
+ "tito-sanchez": {},
  "tobey-will-doit": {},
  "tom-rafferty": {},
  "tom-skinner": {
@@ -638,6 +725,12 @@
   "wiki": "Vasiliy Lomachenko",
   "country": "Ukraine"
  },
+ "venz-gabriel-silo": {
+  "wins": 2,
+  "losses": 2,
+  "kos": 1,
+  "draws": 1
+ },
  "vic-santoro": {},
  "vinnie-kemp": {},
  "vlad-panin": {},
@@ -651,12 +744,23 @@
   "wins": 9,
   "losses": 0
  },
+ "yadira-mendoza": {},
+ "yadriel-caban-gerena": {
+  "wins": 4,
+  "losses": 0,
+  "kos": 4
+ },
  "yonnaiquer-rondon": {},
  "young-bob": {},
  "yuga-ozaki": {},
  "yukinori-oguni": {
   "wiki": "Yukinori Oguni",
   "country": "Japan"
+ },
+ "yuma-kojo": {
+  "wins": 1,
+  "losses": 0,
+  "kos": 1
  },
  "zayn-ahmed": {}
 }

@@ -34,6 +34,7 @@ FLAGS = {
     "DR Congo": "🇨🇩", "Argentina": "🇦🇷", "Spain": "🇪🇸", "Germany": "🇩🇪", "South Africa": "🇿🇦", "Ghana": "🇬🇭", "Italy": "🇮🇹",
     "Venezuela": "🇻🇪", "Colombia": "🇨🇴", "Cuba": "🇨🇺", "Poland": "🇵🇱", "Netherlands": "🇳🇱", "Nigeria": "🇳🇬",
     "Dominican Republic": "🇩🇴", "Brazil": "🇧🇷", "China": "🇨🇳", "India": "🇮🇳", "Uzbekistan": "🇺🇿", "Cuba": "🇨🇺",
+    "Armenia": "🇦🇲", "Belarus": "🇧🇾",
 }
 
 

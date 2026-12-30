@@ -370,7 +370,8 @@
   "sources": [
    "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
    "https://schedule.fightnews.com/",
-   "https://sports.yahoo.com/boxing/articles/floyd-mayweather-vs-matty-floyd-183723143.html"
+   "https://sports.yahoo.com/boxing/articles/floyd-mayweather-vs-matty-floyd-183723143.html",
+   "https://frontrowfightseries.com/fight-night/"
   ],
   "bouts": [
    {
@@ -378,8 +379,47 @@
     "blue": "Matty Floyd",
     "rounds": 8,
     "title": "Exhibition"
+   },
+   {
+    "red": "My Mate Nate",
+    "blue": "Tayo Ricci"
    }
   ]
+ },
+ {
+  "date": "2027-01-05",
+  "venue": "Distrito T-Mobile",
+  "city": "San Juan",
+  "country": "Puerto Rico",
+  "channels": [
+   {
+    "id": "youtube",
+    "ppv": false
+   }
+  ],
+  "start": "2027-01-05T22:00",
+  "promotion": "MVP Fight Week Showcase 3",
+  "note": "Two bouts at the open workout for Serrano v Falzon. Free on the MVP and DAZN YouTube channels.",
+  "sources": [
+   "https://www.mostvaluablepromotions.com/the-last-walk-serrano-vs-falzon-fight-week-schedule/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
+  ],
+  "bouts": [
+   {
+    "red": "Sa'Rai Brown-El",
+    "blue": "Gloria Munguilla",
+    "weight": "Light flyweight",
+    "rounds": 6,
+    "women": true
+   },
+   {
+    "red": "Yadriel Caban Gerena",
+    "blue": "Mario Lavegar",
+    "weight": "Super flyweight",
+    "rounds": 4
+   }
+  ],
+  "mainWalk": "2027-01-05T22:45"
  },
  {
   "date": "2027-01-09",
@@ -392,12 +432,14 @@
     "ppv": false
    }
   ],
-  "start": "2027-01-10T00:00",
+  "start": "2027-01-09T21:15",
   "mainWalk": "2027-01-10T04:00",
   "sources": [
    "https://boxingnext.com/fights/amanda-serrano-vs-skye-falzon/",
    "https://schedule.fightnews.com/",
-   "https://www.boxingscene.com/schedule"
+   "https://www.boxingscene.com/schedule",
+   "https://www.mostvaluablepromotions.com/the-last-walk-serrano-vs-falzon-fight-week-schedule/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -455,8 +497,16 @@
     "blue": "Daine Smikle",
     "rounds": 8,
     "weight": "Middleweight"
+   },
+   {
+    "red": "Jerryanis Morales",
+    "blue": "Yadira Mendoza",
+    "weight": "Light flyweight",
+    "rounds": 4,
+    "women": true
    }
-  ]
+  ],
+  "note": "The undercard starts at 21:15 and the main card at 01:00."
  },
  {
   "date": "2027-01-09",
@@ -496,11 +546,13 @@
   "channels": [],
   "start": "2027-01-11T07:00",
   "mainWalk": "2027-01-11T11:00",
-  "note": "No UK broadcaster has been confirmed. It's on Prime Video in Japan.",
+  "note": "No UK broadcaster has been confirmed. It's on Prime Video in Japan, and DAZN has it in selected other countries from 08:15 UK time, but the UK hasn't been named.",
   "sources": [
    "https://boxingnext.com/fights/shokichi-iwata-vs-rene-santiago/",
    "https://schedule.fightnews.com/",
-   "https://fightersweekly.com/fight-schedule/boxing/"
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://schedule.fightmag.com/events/tenshin-nasukawa-vs-antonio-vargas/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -522,6 +574,24 @@
     "weight": "Featherweight",
     "rounds": 10,
     "title": "WBC final eliminator"
+   },
+   {
+    "red": "Yuma Kojo",
+    "blue": "Venz Gabriel Silo",
+    "weight": "Featherweight",
+    "rounds": 6
+   },
+   {
+    "red": "Sota Nakayama",
+    "blue": "Mark Anthony Burias",
+    "weight": "Featherweight",
+    "rounds": 6
+   },
+   {
+    "red": "Teruki Suzuki",
+    "blue": "Keisuke Ozawa",
+    "weight": "Super bantamweight",
+    "rounds": 4
    }
   ]
  },
@@ -691,7 +761,8 @@
   "mainWalk": "2027-01-23T22:00",
   "sources": [
    "https://boxingnext.com/fights/jacob-bank-vs-janibek-alimkhanuly/",
-   "https://fightersweekly.com/fight-schedule/boxing/"
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -712,7 +783,44 @@
    {
     "red": "Thorbjorn Boudigaard",
     "blue": "Jordan Thompson",
-    "weight": "Heavyweight"
+    "weight": "Heavyweight",
+    "rounds": 8
+   },
+   {
+    "red": "Ahmad El Ahmad",
+    "blue": "Azaad Nasir",
+    "weight": "Super featherweight",
+    "rounds": 8
+   },
+   {
+    "red": "Morten Givskov",
+    "blue": "Ivica Bacurin",
+    "weight": "Heavyweight",
+    "rounds": 6
+   },
+   {
+    "red": "Cristinel Costel Mazareanu",
+    "blue": "Martin Gruy",
+    "weight": "Middleweight",
+    "rounds": 6
+   },
+   {
+    "red": "Lucas Esonga Ashira",
+    "blue": "Seiran Engel",
+    "weight": "Middleweight",
+    "rounds": 4
+   },
+   {
+    "red": "Noah Furberg Henriksen",
+    "blue": "Marian Buchanec",
+    "weight": "Middleweight",
+    "rounds": 4
+   },
+   {
+    "red": "Dao Atthapon Srimueang",
+    "blue": "Emir Erkinbekov",
+    "weight": "Lightweight",
+    "rounds": 4
    }
   ]
  },
@@ -732,7 +840,8 @@
   "sources": [
    "https://boxingnext.com/fights/arnold-barboza-jr-vs-oscar-duarte/",
    "https://fightersweekly.com/fight-schedule/boxing/",
-   "https://schedule.fightnews.com/"
+   "https://schedule.fightnews.com/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -747,6 +856,48 @@
     "weight": "Super welterweight",
     "rounds": 12,
     "title": "Vacant WBC interim title"
+   },
+   {
+    "red": "Robin Safar",
+    "blue": "TBA",
+    "weight": "Cruiserweight",
+    "rounds": 10
+   },
+   {
+    "red": "Tito Sanchez",
+    "blue": "TBA",
+    "weight": "Super bantamweight",
+    "rounds": 10
+   },
+   {
+    "red": "Grant Flores",
+    "blue": "TBA",
+    "weight": "Super welterweight",
+    "rounds": 10
+   },
+   {
+    "red": "Jorge Chavez",
+    "blue": "TBA",
+    "weight": "Super bantamweight",
+    "rounds": 10
+   },
+   {
+    "red": "Daniel Garcia",
+    "blue": "TBA",
+    "weight": "Lightweight",
+    "rounds": 8
+   },
+   {
+    "red": "Fabian Guzman",
+    "blue": "TBA",
+    "weight": "Middleweight",
+    "rounds": 8
+   },
+   {
+    "red": "Duke Ragan",
+    "blue": "TBA",
+    "weight": "Featherweight",
+    "rounds": 6
    }
   ]
  },
@@ -767,7 +918,8 @@
    "https://boxingnext.com/fights/",
    "https://fightersweekly.com/fight-schedule/boxing/",
    "https://www.fightmag.com/khataev-vs-gallegos-headlines-in-montreal-in-january/",
-   "https://fightnews.com/khataev-vs-gallegos-eye-of-the-tiger-promises-fireworks-to-kick-off-2027/201694"
+   "https://fightnews.com/khataev-vs-gallegos-eye-of-the-tiger-promises-fireworks-to-kick-off-2027/201694",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -781,7 +933,8 @@
     "red": "Moreno Fendero",
     "blue": "Ian Green",
     "weight": "Super middleweight",
-    "title": "WBC Continental Americas title"
+    "title": "WBC Continental Americas title",
+    "rounds": 10
    },
    {
     "red": "Christopher Guerrero",
@@ -792,27 +945,32 @@
     "red": "Mehmet Unal",
     "blue": "TBA",
     "weight": "Light heavyweight",
-    "title": "WBC Continental Americas title"
+    "title": "WBC Continental Americas title",
+    "rounds": 10
    },
    {
     "red": "Thomas Chabot",
     "blue": "TBA",
-    "weight": "Super featherweight"
+    "weight": "Super featherweight",
+    "rounds": 10
    },
    {
     "red": "Wyatt Sanford",
     "blue": "TBA",
-    "weight": "Lightweight"
+    "weight": "Lightweight",
+    "rounds": 8
    },
    {
     "red": "Keven Beausejour",
     "blue": "TBA",
-    "weight": "Light heavyweight"
+    "weight": "Light heavyweight",
+    "rounds": 6
    },
    {
     "red": "Keoma Ali",
     "blue": "TBA",
-    "weight": "Super featherweight"
+    "weight": "Super featherweight",
+    "rounds": 4
    }
   ]
  },
@@ -833,7 +991,9 @@
   "sources": [
    "https://boxingnext.com/fights/edgar-berlanga-vs-connor-coyle/",
    "https://www.boxingscene.com/schedule",
-   "https://fightersweekly.com/fight-schedule/boxing/"
+   "https://fightersweekly.com/fight-schedule/boxing/",
+   "https://www.fightmag.com/trinidad-faces-hovhannisyan-on-berlanga-vs-coyle-undercard/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -845,12 +1005,20 @@
    {
     "red": "Andy Hiraoka",
     "blue": "Ricardo Salas",
-    "weight": "Welterweight"
+    "weight": "Welterweight",
+    "rounds": 10
    },
    {
     "red": "Cain Sandoval",
     "blue": "Vlad Panin",
-    "weight": "Welterweight"
+    "weight": "Welterweight",
+    "rounds": 10
+   },
+   {
+    "red": "Omar Trinidad",
+    "blue": "Azat Hovhannisyan",
+    "weight": "Featherweight",
+    "rounds": 10
    }
   ]
  },
@@ -872,7 +1040,8 @@
    "https://dave.sport/news/dubois-parker-undercard-powell-goodwinn/",
    "https://boxingnext.com/fights/daniel-dubois-vs-joseph-parker/",
    "https://www.dazn.com/en-US/news/boxing/daniel-dubois-vs-joseph-parker-confirmed-date-wbo-world-heavyweight-title/1m8gqgtb46uoq116e9uzj9h114",
-   "https://schedule.fightmag.com/events/daniel-dubois-vs-joseph-parker/"
+   "https://schedule.fightmag.com/events/daniel-dubois-vs-joseph-parker/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -885,12 +1054,15 @@
    {
     "red": "Lewis Edmondson",
     "blue": "Bradley Rea",
-    "weight": "Light heavyweight"
+    "weight": "Light heavyweight",
+    "rounds": 10
    },
    {
     "red": "Louie O'Doherty",
     "blue": "Michael Gomez Jr.",
-    "weight": "Lightweight"
+    "weight": "Lightweight",
+    "rounds": 12,
+    "title": "British and Commonwealth titles"
    },
    {
     "red": "Harry Powell",
@@ -901,13 +1073,13 @@
    },
    {
     "red": "Jack Turner",
-    "blue": "TBA",
+    "blue": "Juan Hernandez Martinez",
     "weight": "Bantamweight",
     "rounds": 8
    },
    {
     "red": "Lewis Richardson",
-    "blue": "TBA",
+    "blue": "Harley Collison",
     "weight": "Middleweight",
     "rounds": 8
    },
@@ -982,7 +1154,8 @@
   "sources": [
    "https://boxingnext.com/fights/harlem-eubank-vs-greg-outlaw/",
    "https://en.wikipedia.org/wiki/2027_in_Misfits_Boxing_and_MF_Pro",
-   "https://www.fightmag.com/three-fights-set-for-eubank-vs-outlaw-undercard/"
+   "https://www.fightmag.com/three-fights-set-for-eubank-vs-outlaw-undercard/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -994,18 +1167,21 @@
    {
     "red": "Niall Brown",
     "blue": "Germaine Brown",
-    "weight": "Super middleweight"
+    "weight": "Super middleweight",
+    "rounds": 10
    },
    {
     "red": "Matty Harris",
     "blue": "Harvey Dykes",
-    "weight": "Heavyweight"
+    "weight": "Heavyweight",
+    "rounds": 10
    },
    {
     "red": "Aaron Prospere",
     "blue": "Connor Gray",
     "weight": "Super lightweight",
-    "title": "English title"
+    "title": "English title",
+    "rounds": 10
    }
   ]
  },
@@ -1182,25 +1358,28 @@
  },
  {
   "date": "2027-02-13",
-  "venue": "",
-  "city": "",
-  "country": "",
+  "venue": "Resorts World",
+  "city": "Las Vegas",
+  "country": "United States",
   "channels": [
    {
     "id": "dazn",
     "ppv": false
    }
   ],
-  "note": "Venue and start time are still to be announced.",
+  "note": "The start time is still to be announced.",
   "sources": [
    "https://fightersweekly.com/fight-schedule/boxing/",
-   "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/"
+   "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/",
+   "https://tribune.net.ph/2026/12/12/arum-says-suarez-lomachenko-done-deal",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
     "red": "Vasiliy Lomachenko",
     "blue": "Charly Suarez",
-    "weight": "Super featherweight"
+    "weight": "Super featherweight",
+    "rounds": 12
    }
   ]
  },
@@ -1283,6 +1462,84 @@
   "mainWalk": "2027-02-20T22:00"
  },
  {
+  "date": "2027-02-20",
+  "venue": "",
+  "city": "Manchester",
+  "country": "England",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "note": "Opponents, the venue and the start time haven't been announced.",
+  "sources": [
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a",
+   "https://middleeasy.com/boxing/eddie-hearn-catterall-lopez-wba-appeal-february20/"
+  ],
+  "bouts": [
+   {
+    "red": "Jack Catterall",
+    "blue": "TBA",
+    "weight": "Welterweight",
+    "rounds": 12,
+    "title": "WBA (Regular) title"
+   },
+   {
+    "red": "Pat Brown",
+    "blue": "TBA",
+    "weight": "Cruiserweight",
+    "rounds": 12,
+    "title": "British and Commonwealth titles"
+   }
+  ]
+ },
+ {
+  "date": "2027-02-25",
+  "venue": "Cabaret du Casino de Montreal",
+  "city": "Montreal",
+  "country": "Canada",
+  "channels": [
+   {
+    "id": "dazn",
+    "ppv": false
+   }
+  ],
+  "start": "2027-02-25T23:00",
+  "note": "Opponents haven't been announced.",
+  "sources": [
+   "https://schedule.fightmag.com/events/eye-of-the-tiger-february-25-2027/",
+   "https://www.fightbookmma.com/jhon-orobio-montreal-february-25-2027-dazn/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
+  ],
+  "bouts": [
+   {
+    "red": "Jhon Orobio",
+    "blue": "TBA",
+    "weight": "Super lightweight",
+    "rounds": 10
+   },
+   {
+    "red": "Dzmitry Asanau",
+    "blue": "TBA",
+    "weight": "Lightweight",
+    "rounds": 10
+   },
+   {
+    "red": "Avery Martin-Duval",
+    "blue": "TBA",
+    "weight": "Lightweight",
+    "rounds": 10
+   },
+   {
+    "red": "Nickenson Denis",
+    "blue": "TBA",
+    "weight": "Super middleweight",
+    "rounds": 4
+   }
+  ]
+ },
+ {
   "date": "2027-02-27",
   "venue": "Copper Box Arena",
   "city": "London",
@@ -1298,38 +1555,46 @@
   "sources": [
    "https://fightersweekly.com/fight-schedule/boxing/",
    "https://britishboxingnews.co.uk/blogs/boxing-in-2027-every-major-fight-announced-so-far-with-dates-and-uk-times/",
-   "https://www.skysports.com/boxing/news/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february"
+   "https://www.skysports.com/boxing/news/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
     "red": "Martin Bakole",
     "blue": "TBA",
-    "weight": "Heavyweight"
+    "weight": "Heavyweight",
+    "rounds": 10
    },
    {
     "red": "Johnny Fisher",
     "blue": "TBA",
-    "weight": "Heavyweight"
+    "weight": "Heavyweight",
+    "rounds": 10
    },
    {
     "red": "Lucas Roehrig",
     "blue": "TBA",
-    "weight": "Cruiserweight"
+    "weight": "Cruiserweight",
+    "rounds": 8
    },
    {
     "red": "Kayla Allen",
     "blue": "TBA",
-    "women": true
+    "women": true,
+    "rounds": 6,
+    "weight": "Super lightweight"
    },
    {
     "red": "Vinnie Kemp",
     "blue": "TBA",
-    "weight": "Middleweight"
+    "weight": "Middleweight",
+    "rounds": 4
    },
    {
     "red": "Fred Pullen",
     "blue": "TBA",
-    "weight": "Lightweight"
+    "weight": "Lightweight",
+    "rounds": 4
    }
   ]
  },
@@ -1403,7 +1668,9 @@
   "mainWalk": "2027-03-09T11:15",
   "sources": [
    "https://boxingnext.com/fights/naoya-inoue-vs-bruce-carrington/",
-   "https://www.boxingscene.com/schedule"
+   "https://www.boxingscene.com/schedule",
+   "https://www.ringmagazine.com/news/takuma-inoue-andrew-cain-title-fight-set-for-march-9-5KYrRTbV6pxJYI8eDfl7sd",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
@@ -1415,26 +1682,30 @@
    },
    {
     "red": "Takuma Inoue",
-    "blue": "TBA",
-    "rounds": 12
+    "blue": "Andrew Cain",
+    "rounds": 12,
+    "weight": "Bantamweight",
+    "title": "WBC title"
    }
   ]
  },
  {
   "date": "2027-03-13",
-  "venue": "",
-  "city": "",
-  "country": "",
+  "venue": "Arena CDMX",
+  "city": "Mexico City",
+  "country": "Mexico",
   "channels": [
    {
     "id": "dazn",
     "ppv": false
    }
   ],
-  "note": "Venue and start time are still to be announced.",
+  "note": "The start time is still to be announced.",
   "sources": [
    "https://fightersweekly.com/fight-schedule/boxing/",
-   "https://split-decision.co.uk/boxing-schedule/"
+   "https://split-decision.co.uk/boxing-schedule/",
+   "https://mvt.com.mx/el-mexiquense-william-zepeda-enfrentara-al-invicto-jadier-herrera-en-cdmx/",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
   ],
   "bouts": [
    {
