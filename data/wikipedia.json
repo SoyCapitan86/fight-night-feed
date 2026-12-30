@@ -1,7 +1,7 @@
 {
  "Adelaida Ruiz": {
   "born": "1988-10-17",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 163,
   "history": [
@@ -203,7 +203,7 @@
   "wins": 19
  },
  "Amanda Serrano": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 168,
   "history": [
@@ -716,9 +716,166 @@
   "wiki": "https://en.wikipedia.org/wiki/Amanda_Serrano",
   "wins": 50
  },
+ "Andrew Cain (boxer)": {
+  "born": "1996-08-03",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 163,
+  "history": [
+   {
+    "date": "7 Feb 2026",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Alejandro Jair Gonzalez",
+    "place": "Liverpool Arena, Liverpool, England",
+    "result": "Win",
+    "round": "9 (12), 1:22"
+   },
+   {
+    "date": "15 Mar 2025",
+    "method": "SD",
+    "note": "Retained British and Commonwealth bantamweight titles; won vacant WBC Silver bantamweight title",
+    "opponent": "Charlie Edwards",
+    "place": "Liverpool Arena, Liverpool, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "5 Oct 2024",
+    "method": "TKO",
+    "note": "Won vacant WBC International Silver bantamweight title",
+    "opponent": "Lazaro Casseres",
+    "place": "Liverpool Arena, Liverpool, England",
+    "result": "Win",
+    "round": "2 (10), 1:48"
+   },
+   {
+    "date": "20 Jul 2024",
+    "method": "TKO",
+    "note": "Won British and Commonwealth bantamweight titles",
+    "opponent": "Ashley Lane",
+    "place": "bp pulse LIVE, Birmingham, England",
+    "result": "Win",
+    "round": "5 (12), 1:47"
+   },
+   {
+    "date": "20 Apr 2024",
+    "method": "KO",
+    "note": "",
+    "opponent": "Darwing Martinez",
+    "place": "York Hall, London, England",
+    "result": "Win",
+    "round": "4 (8), 1:27"
+   },
+   {
+    "date": "25 Mar 2023",
+    "method": "SD",
+    "note": "Lost WBC International Silver super-bantamweight title",
+    "opponent": "Ionut Baluta",
+    "place": "International Centre, Telford, England",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "20 May 2022",
+    "method": "KO",
+    "note": "Retained WBC International Silver super-bantamweight title",
+    "opponent": "Luis Moreno",
+    "place": "York Hall, London, England",
+    "result": "Win",
+    "round": "1 (10), 2:02"
+   },
+   {
+    "date": "16 Apr 2022",
+    "method": "TKO",
+    "note": "Won vacant WBC International Silver super-bantamweight title",
+    "opponent": "Pablo Ariel Gomez",
+    "place": "International Centre, Telford, England",
+    "result": "Win",
+    "round": "1 (10), 0:19"
+   },
+   {
+    "date": "6 Nov 2021",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Uriel Lopez Juarez",
+    "place": "Utilita Arena, Birmingham, England",
+    "result": "Win",
+    "round": "6 (6), 0:02"
+   },
+   {
+    "date": "30 Apr 2021",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Stephen Jackson",
+    "place": "York Hall, London, England",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "31 Jul 2020",
+    "method": "RTD",
+    "note": "",
+    "opponent": "Ed Harrison",
+    "place": "BT Sport Studio, London, England",
+    "result": "Win",
+    "round": "3 (6), 3:00"
+   },
+   {
+    "date": "28 Feb 2020",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Rafael Castillo",
+    "place": "Grand Central Hall, Liverpool, England",
+    "result": "Win",
+    "round": "1 (4), 2:33"
+   },
+   {
+    "date": "21 Sep 2019",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Elvis Guillen",
+    "place": "Greenbank Sports Academy, Liverpool, England",
+    "result": "Win",
+    "round": "2 (4), 1:25"
+   },
+   {
+    "date": "4 May 2019",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Steven White",
+    "place": "Greenbank Sports Academy, Liverpool, England",
+    "result": "Win",
+    "round": "3 (4), 2:48"
+   },
+   {
+    "date": "17 Oct 2015",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Luke Fash",
+    "place": "Grand Central Hall, Liverpool, England",
+    "result": "Win",
+    "round": "2 (4)"
+   },
+   {
+    "date": "18 Apr 2015",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Patrik Bartos",
+    "place": "Liverpool Arena, Liverpool, England",
+    "result": "Win",
+    "round": "2 (4), 2:16"
+   }
+  ],
+  "kos": 13,
+  "losses": 1,
+  "stance": "Orthodox",
+  "wiki": "https://en.wikipedia.org/wiki/Andrew_Cain_%28boxer%29",
+  "wins": 15
+ },
  "Andrew Moloney": {
   "born": "1991-01-10",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 165,
   "history": [
@@ -1039,7 +1196,7 @@
  },
  "Andy Hiraoka": {
   "born": "1996-08-08",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 182,
   "history": [
@@ -1279,7 +1436,7 @@
  },
  "Anthony Cacace": {
   "born": "1989-02-02",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 178,
   "history": [
@@ -1537,7 +1694,7 @@
  },
  "Anthony Joshua": {
   "born": "1989-10-15",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 198,
   "history": [
@@ -1873,7 +2030,7 @@
  },
  "Anthony Olascuaga": {
   "born": "1999-01-01",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 166,
   "history": [
@@ -2014,7 +2171,7 @@
  },
  "Antonio Vargas (boxer)": {
   "born": "1996-08-15",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 166,
   "history": [
@@ -2235,7 +2392,7 @@
  },
  "Arnold Barboza Jr.": {
   "born": "1991-12-09",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -2555,7 +2712,7 @@
  },
  "Arslanbek Makhmudov": {
   "born": "1989-06-07",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 197,
   "history": [
@@ -2786,7 +2943,7 @@
  },
  "Arthur Biyarslanov": {
   "born": "1995-04-22",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -2986,9 +3143,285 @@
   "wiki": "https://en.wikipedia.org/wiki/Arthur_Biyarslanov",
   "wins": 21
  },
+ "Azat Hovhannisyan": {
+  "born": "1988-08-15",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 168,
+  "history": [
+   {
+    "date": "5 Apr 2026",
+    "method": "MD",
+    "note": "",
+    "opponent": "Eduardo Baez",
+    "place": "Meta Apex, Enterprise, Nevada, U.S.",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "23 Jan 2026",
+    "method": "UD",
+    "note": "",
+    "opponent": "Aidos Medet",
+    "place": "Thunder Studios, Long Beach, California, U.S.",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "10 May 2025",
+    "method": "UD",
+    "note": "",
+    "opponent": "Sebastian Hernandez",
+    "place": "Pechanga Arena, San Diego, California, U.S.",
+    "result": "Loss",
+    "round": "10"
+   },
+   {
+    "date": "24 Aug 2024",
+    "method": "UD",
+    "note": "For vacant WBC Silver super-bantamweight title",
+    "opponent": "David Picasso",
+    "place": "Mexico City Arena, Mexico City, Mexico",
+    "result": "Loss",
+    "round": "12"
+   },
+   {
+    "date": "18 Feb 2023",
+    "method": "KO",
+    "note": "",
+    "opponent": "Luis Nery",
+    "place": "Pomona Fox Theater, Pomona, California, US",
+    "result": "Loss",
+    "round": "11 (12), 1:51"
+   },
+   {
+    "date": "9 Apr 2022",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Dagoberto Aguero",
+    "place": "Alamodome, San Antonio, Texas, US",
+    "result": "Win",
+    "round": "2 (10), 1:11"
+   },
+   {
+    "date": "9 Jul 2021",
+    "method": "UD",
+    "note": "",
+    "opponent": "Jose Santos Gonzalez",
+    "place": "Banc of California Stadium, Los Angeles, California, US",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "13 Feb 2021",
+    "method": "KO",
+    "note": "",
+    "opponent": "Enrique Bernache",
+    "place": "Fantasy Springs Resort Casino, Indio, California, US",
+    "result": "Win",
+    "round": "8 (10), 2:59"
+   },
+   {
+    "date": "5 Sep 2019",
+    "method": "KO",
+    "note": "",
+    "opponent": "Franklin Manzanilla",
+    "place": "Belasco Theater, Los Angeles, California, US",
+    "result": "Win",
+    "round": "4 (12), 2:58"
+   },
+   {
+    "date": "13 Jun 2019",
+    "method": "KO",
+    "note": "",
+    "opponent": "Glenn Porras",
+    "place": "Avalon Hollywood, Los Angeles, California, US",
+    "result": "Win",
+    "round": "4 (10), 2:09"
+   },
+   {
+    "date": "9 Feb 2019",
+    "method": "KO",
+    "note": "",
+    "opponent": "Lolito Sonsona",
+    "place": "Fantasy Springs Resort Casino, Indio, California, US",
+    "result": "Win",
+    "round": "5 (10), 2:23"
+   },
+   {
+    "date": "12 Oct 2018",
+    "method": "KO",
+    "note": "",
+    "opponent": "Jesus Martinez",
+    "place": "Belasco Theater, Los Angeles, California, US",
+    "result": "Win",
+    "round": "4 (8), 0:30"
+   },
+   {
+    "date": "12 May 2018",
+    "method": "UD",
+    "note": "For WBC super-bantamweight title",
+    "opponent": "Rey Vargas",
+    "place": "Turning Stone Resort Casino, Verona, New York, US",
+    "result": "Loss",
+    "round": "12"
+   },
+   {
+    "date": "9 Mar 2018",
+    "method": "KO",
+    "note": "Retained WBC Continental Americas super-bantamweight title",
+    "opponent": "Ronny Rios",
+    "place": "The Forum, Costa Mesa, California, US",
+    "result": "Win",
+    "round": "6 (10), 1:12"
+   },
+   {
+    "date": "23 Sep 2017",
+    "method": "UD",
+    "note": "Won vacant WBC Continental Americas super-bantamweight title",
+    "opponent": "Sergio Frias",
+    "place": "The Forum, Inglewood, California, US",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "2 Jun 2017",
+    "method": "UD",
+    "note": "",
+    "opponent": "Isao Gonzalo Carranza",
+    "place": "Belasco Theater, Los Angeles, California, US",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "23 Mar 2017",
+    "method": "KO",
+    "note": "",
+    "opponent": "Diuhl Olguin",
+    "place": "Fantasy Springs Resort Casino, Indio, California, US",
+    "result": "Win",
+    "round": "6 (8), 2:47"
+   },
+   {
+    "date": "4 Nov 2016",
+    "method": "KO",
+    "note": "",
+    "opponent": "Israel Rojas",
+    "place": "Belasco Theater, Los Angeles, California, US",
+    "result": "Win",
+    "round": "1 (6), 1:31"
+   },
+   {
+    "date": "15 Jul 2016",
+    "method": "KO",
+    "note": "",
+    "opponent": "Mario Ayala",
+    "place": "Fantasy Springs Resort Casino, Indio, California, US",
+    "result": "Win",
+    "round": "5 (6), 2:18"
+   },
+   {
+    "date": "24 Oct 2015",
+    "method": "KO",
+    "note": "",
+    "opponent": "Jesus Serrano",
+    "place": "Marriott Convention Center, Burbank, California, US",
+    "result": "Win",
+    "round": "3 (8), 2:29"
+   },
+   {
+    "date": "31 Jul 2015",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Daniel Quevedo",
+    "place": "Fair Grounds, Chino, California, US",
+    "result": "Win",
+    "round": "3 (6), 0:36"
+   },
+   {
+    "date": "29 Nov 2014",
+    "method": "MD",
+    "note": "",
+    "opponent": "Walter Santibanes",
+    "place": "Westin Bonaventure Hotel, Los Angeles, California, US",
+    "result": "Loss",
+    "round": "6"
+   },
+   {
+    "date": "19 Sep 2014",
+    "method": "KO",
+    "note": "",
+    "opponent": "Ali González",
+    "place": "Westin Bonaventure Hotel, Los Angeles, California, US",
+    "result": "Win",
+    "round": "3 (6), 2:16"
+   },
+   {
+    "date": "18 Jul 2014",
+    "method": "KO",
+    "note": "",
+    "opponent": "Manuel Galaviz",
+    "place": "Quiet Cannon, Montebello, California, US",
+    "result": "Win",
+    "round": "2 (6), 2:36"
+   },
+   {
+    "date": "21 Sep 2012",
+    "method": "UD",
+    "note": "",
+    "opponent": "Raymond Chacon",
+    "place": "Chumash Casino Resort, Santa Ynez, California, US",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "24 Aug 2012",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Michael Wood",
+    "place": "Geelong Arena, Geelong, Australia",
+    "result": "Win",
+    "round": "3 (4), 1:32"
+   },
+   {
+    "date": "17 Feb 2012",
+    "method": "KO",
+    "note": "",
+    "opponent": "William Fisher",
+    "place": "Chumash Casino Resort, Santa Ynez, California, US",
+    "result": "Win",
+    "round": "4 (4), 2:43"
+   },
+   {
+    "date": "3 Sep 2011",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Sergey Tasimov",
+    "place": "Karen Demirchyan Complex, Yerevan, Armenia",
+    "result": "Win",
+    "round": "2 (6), 2:50"
+   },
+   {
+    "date": "23 Apr 2011",
+    "method": "UD",
+    "note": "",
+    "opponent": "Juan Reyes",
+    "place": "Nokia Theatre L.A. Live, Los Angeles, California, US",
+    "result": "Loss",
+    "round": "4"
+   }
+  ],
+  "kos": 17,
+  "losses": 6,
+  "nickname": "Crazy A",
+  "reachCm": 165,
+  "stance": "Orthodox",
+  "wiki": "https://en.wikipedia.org/wiki/Azat_Hovhannisyan",
+  "wins": 23
+ },
  "Ben Crocker (boxer)": {
   "born": "1994-10-16",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "kos": 3,
   "losses": 1,
@@ -2997,7 +3430,7 @@
  },
  "Bradley Rea": {
   "born": "1998-02-16",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "history": [
    {
@@ -3235,7 +3668,7 @@
  },
  "Brandon Adams (boxer)": {
   "born": "1989-07-31",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -3526,7 +3959,7 @@
  },
  "Brian Norman Jr.": {
   "born": "2000-11-23",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -3838,7 +4271,7 @@
  },
  "Bruce Carrington": {
   "born": "1997-04-17",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -4015,7 +4448,7 @@
  },
  "Caroline Dubois (boxer)": {
   "born": "2001-01-11",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 166,
   "history": [
@@ -4170,7 +4603,7 @@
  },
  "Chantelle Cameron": {
   "born": "1991-05-14",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -4409,7 +4842,7 @@
  },
  "Charlie Edwards (boxer)": {
   "born": "1993-02-08",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 168,
   "history": [
@@ -4657,7 +5090,7 @@
  },
  "Charly Suarez": {
   "born": "1988-08-14",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 168,
   "history": [
@@ -4858,7 +5291,7 @@
  },
  "Chloe Watson (boxer)": {
   "born": "2000-01-13",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 165,
   "history": [
@@ -4988,7 +5421,7 @@
  },
  "Chris Eubank Jr.": {
   "born": "1989-09-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 179,
   "history": [
@@ -5360,7 +5793,7 @@
  },
  "Connor Coyle": {
   "born": "1990-05-25",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 183,
   "history": [
@@ -5591,7 +6024,7 @@
  },
  "Constantin Ursu": {
   "born": "2000-03-08",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 180,
   "history": [
@@ -5749,7 +6182,7 @@
  },
  "Daigo Higa": {
   "born": "1995-08-09",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 3,
   "heightCm": 163,
   "history": [
@@ -6015,7 +6448,7 @@
  },
  "Daniel Dubois": {
   "born": "1997-09-06",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 196,
   "history": [
@@ -6279,7 +6712,7 @@
  },
  "Devin Haney": {
   "born": "1998-11-17",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -6613,9 +7046,248 @@
   "wiki": "https://en.wikipedia.org/wiki/Devin_Haney",
   "wins": 34
  },
+ "Duke Ragan": {
+  "born": "1997-09-18",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 165,
+  "history": [
+   {
+    "date": "14 Oct 2023",
+    "method": "SD",
+    "note": "",
+    "opponent": "Jose Perez",
+    "place": "Fort Bend Epicenter, Rosenberg, Texas, U.S.",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "29 Oct 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Luis Lebron",
+    "place": "Madison Square Garden, New York City, New York, U.S.",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "13 Aug 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "D'Angelo Fuentes",
+    "place": "Resorts World Las Vegas, Winchester, Nevada, U.S.",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "21 May 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Victorino Gonzalez",
+    "place": "Resorts World Las Vegas, Winchester, Nevada, U.S.",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "9 Apr 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Diuhl Olguin",
+    "place": "The Hangar, Costa Mesa, California, U.S.",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "10 Apr 2021",
+    "method": "UD",
+    "note": "",
+    "opponent": "Charles Clark",
+    "place": "Osage Casino, Tulsa, Oklahoma, U.S.",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "14 Nov 2020",
+    "method": "UD",
+    "note": "",
+    "opponent": "Sebastian Gutierrez",
+    "place": "MGM Grand Conference Center, Paradise, Nevada, U.S.",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "3 Oct 2020",
+    "method": "UD",
+    "note": "",
+    "opponent": "John Moraga",
+    "place": "MGM Grand Conference Center, Paradise, Nevada, U.S.",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "22 Aug 2020",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Luis Alvarado",
+    "place": "MGM Grand Conference Center, Paradise, Nevada, U.S.",
+    "result": "Win",
+    "round": "1 (4), 0:42"
+   }
+  ],
+  "kos": 1,
+  "losses": 0,
+  "stance": "Orthodox",
+  "wiki": "https://en.wikipedia.org/wiki/Duke_Ragan",
+  "wins": 9
+ },
+ "Dzmitry Asanau": {
+  "born": "1996-05-18",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 176,
+  "history": [
+   {
+    "date": "9 Oct 2026",
+    "method": "UD",
+    "note": "Retained WBC Continental Americas and IBF Inter-Continental lightweight titles; Won NABF lightweight title",
+    "opponent": "Luis Santana",
+    "place": "Capitole de Quebec, Quebec City, Canada",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "4 Jun 2026",
+    "method": "TKO",
+    "note": "Retained WBC Continental Americas and IBF Inter-Continental lightweight titles",
+    "opponent": "Roger Gutiérrez",
+    "place": "Montreal Casino, Montreal, Canada",
+    "result": "Win",
+    "round": "6 (10), 1:51"
+   },
+   {
+    "date": "5 Feb 2026",
+    "method": "RTD",
+    "note": "Retained WBC Continental Americas lightweight title",
+    "opponent": "Carlos Ramos",
+    "place": "Montreal Casino, Montreal, Canada",
+    "result": "Win",
+    "round": "7 (10), 3:00"
+   },
+   {
+    "date": "4 Sep 2025",
+    "method": "KO",
+    "note": "Retained WBC Continental Americas lightweight title; Won vacant IBF Inter-Continental lightweight title",
+    "opponent": "Laid Douadi",
+    "place": "Montreal Casino, Montreal, Canada",
+    "result": "Win",
+    "round": "3 (10), 3:00"
+   },
+   {
+    "date": "10 Apr 2025",
+    "method": "UD",
+    "note": "Retained WBC Continental Americas lightweight title",
+    "opponent": "Francesco Patera",
+    "place": "Montreal Casino, Montreal, Canada",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "7 Nov 2024",
+    "method": "TKO",
+    "note": "Won vacant WBC Continental Americas lightweight title",
+    "opponent": "Matías Rueda",
+    "place": "Montreal Casino, Montreal, Canada",
+    "result": "Win",
+    "round": "5 (10), 2:58"
+   },
+   {
+    "date": "17 Aug 2024",
+    "method": "UD",
+    "note": "",
+    "opponent": "Gabriel Camejo",
+    "place": "Videotron Centre, Quebec City, Canada",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "3 Jun 2023",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Cristian Avila",
+    "place": "Universum Gym, Hamburg, Germany",
+    "result": "Win",
+    "round": "4 (8), 2:14"
+   },
+   {
+    "date": "4 Feb 2023",
+    "method": "UD",
+    "note": "",
+    "opponent": "Lesther Lara",
+    "place": "Friedrich-Ebert-Halle, Ludwigshafen, Germany",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "5 Nov 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Ramiro Blanco",
+    "place": "Rudolf Weber-Arena, Oberhausen, Germany",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "10 Sep 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Robin Zamora",
+    "place": "Universum Gym, Hamburg, Germany",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "21 May 2022",
+    "method": "UD",
+    "note": "",
+    "opponent": "Marcos Villasana",
+    "place": "Edel-optics.de Arena, Wilhelmsburg, Hamburg, Germany",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "23 Apr 2022",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Daniel Ibarguen",
+    "place": "Universum Gym, Hamburg, Germany",
+    "result": "Win",
+    "round": "3 (4), 2:20"
+   },
+   {
+    "date": "19 Feb 2022",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Nestor Maradiaga",
+    "place": "Universum Gym, Hamburg, Germany",
+    "result": "Win",
+    "round": "2 (4), 1:42"
+   }
+  ],
+  "kos": 7,
+  "losses": 0,
+  "nickname": "The Wasp",
+  "photo": {
+   "credit": "MiPorto",
+   "licence": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dzmitry_Asanau_Rio2016b.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dzmitry_Asanau_Rio2016b.jpg/500px-Dzmitry_Asanau_Rio2016b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Dzmitry_Asanau",
+  "wins": 14
+ },
  "Edgar Berlanga": {
   "born": "1997-05-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 185,
   "history": [
@@ -6863,7 +7535,7 @@
  },
  "Ermal Hadribeaj": {
   "born": "1993-12-12",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 178,
   "history": [
@@ -7346,7 +8018,7 @@
  },
  "Floyd Mayweather Jr.": {
   "born": "1977-02-24",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -7817,7 +8489,7 @@
  },
  "Hamzah Sheeraz": {
   "born": "1999-05-25",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 190,
   "history": [
@@ -8056,7 +8728,7 @@
  },
  "Imam Khataev": {
   "born": "1994-08-31",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 179,
   "history": [
@@ -8193,9 +8865,339 @@
   "wiki": "https://en.wikipedia.org/wiki/Imam_Khataev",
   "wins": 13
  },
+ "Jack Catterall": {
+  "born": "1993-07-01",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 170,
+  "history": [
+   {
+    "date": "23 May 2026",
+    "method": "UD",
+    "note": "Won vacant WBA (Regular) welterweight title",
+    "opponent": "Shakhram Giyasov",
+    "place": "Pyramids of Giza, Giza, Egypt",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "15 Nov 2025",
+    "method": "TKO",
+    "note": "Won WBO Global welterweight title",
+    "opponent": "Ekow Essuman",
+    "place": "Tottenham Hotspur Stadium, London, England",
+    "result": "Win",
+    "round": "11 (12), 0:50"
+   },
+   {
+    "date": "5 Jul 2025",
+    "method": "TD",
+    "note": "Won IBF Inter-Continental and vacant WBA International welterweight titles; Unanimous TD: Catterall cut from accidental head clash",
+    "opponent": "Harlem Eubank",
+    "place": "Manchester Arena, Manchester, England",
+    "result": "Win",
+    "round": "7 (12), 0:01"
+   },
+   {
+    "date": "15 Feb 2025",
+    "method": "SD",
+    "note": "For vacant WBO Interim light welterweight title",
+    "opponent": "Arnold Barboza Jr.",
+    "place": "Co-op Live, Manchester, England",
+    "result": "Loss",
+    "round": "12"
+   },
+   {
+    "date": "26 Oct 2024",
+    "method": "UD",
+    "note": "Won vacant WBO International light welterweight title",
+    "opponent": "Regis Prograis",
+    "place": "Co-op Live, Manchester, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "25 May 2024",
+    "method": "UD",
+    "note": "",
+    "opponent": "Josh Taylor",
+    "place": "First Direct Arena, Leeds, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "21 Oct 2023",
+    "method": "UD",
+    "note": "",
+    "opponent": "Jorge Linares",
+    "place": "Liverpool Arena, Liverpool, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "27 May 2023",
+    "method": "UD",
+    "note": "Won vacant WBA Inter-Continental light-welterweight title",
+    "opponent": "Darragh Foley",
+    "place": "Manchester Arena, Manchester, England",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "26 Feb 2022",
+    "method": "SD",
+    "note": "For WBA (Super), WBC, IBF, WBO and The Ring light-welterweight titles",
+    "opponent": "Josh Taylor",
+    "place": "OVO Hydro, Glasgow, Scotland",
+    "result": "Loss",
+    "round": "12"
+   },
+   {
+    "date": "28 Nov 2020",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Abderrazak Houya",
+    "place": "Church House, London, England",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "22 Nov 2019",
+    "method": "UD",
+    "note": "",
+    "opponent": "Timo Schwarzkopf",
+    "place": "Caesars Palace Dubai, Dubai, United Arab Emirates",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "27 Apr 2019",
+    "method": "KO",
+    "note": "",
+    "opponent": "Oscar Amador",
+    "place": "The SSE Arena, London, England",
+    "result": "Win",
+    "round": "3 (8), 1:12"
+   },
+   {
+    "date": "6 Oct 2018",
+    "method": "UD",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Ohara Davies",
+    "place": "Leicester Arena, Leicester, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "30 Jun 2018",
+    "method": "UD",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Tyrone McKenna",
+    "place": "The SSE Arena, Belfast, Northern Ireland",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "19 May 2018",
+    "method": "TKO",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Christopher Sebire",
+    "place": "Elland Road, Leeds, England",
+    "result": "Win",
+    "round": "1 (10), 1:47"
+   },
+   {
+    "date": "31 Mar 2018",
+    "method": "KO",
+    "note": "",
+    "opponent": "Kevin McCauley",
+    "place": "Guild Hall, Preston, England",
+    "result": "Win",
+    "round": "1 (6), 2:12"
+   },
+   {
+    "date": "21 Oct 2017",
+    "method": "UD",
+    "note": "Won British light-welterweight title",
+    "opponent": "Tyrone Nurse",
+    "place": "First Direct Arena, Leeds, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "8 Apr 2017",
+    "method": "TKO",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Martin Gethin",
+    "place": "Manchester Arena, Manchester, England",
+    "result": "Win",
+    "round": "3 (10), 1:40"
+   },
+   {
+    "date": "3 Dec 2016",
+    "method": "UD",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Diego Gonzalo Luque",
+    "place": "Lagoon Leisure Centre, Paisley, Scotland",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "12 Aug 2016",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Łukasz Janik",
+    "place": "Village Hotel, Ashton-under-Lyne, England",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "13 May 2016",
+    "method": "UD",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Joe Hughes",
+    "place": "Macron Stadium's Premier Suite, Bolton, England",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "19 Dec 2015",
+    "method": "TKO",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Noe Nunez",
+    "place": "Manchester Arena, Manchester, England",
+    "result": "Win",
+    "round": "3 (10), 2:58"
+   },
+   {
+    "date": "10 Oct 2015",
+    "method": "UD",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Jarkko Putkonen",
+    "place": "Manchester Arena, Manchester, England",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "11 Jul 2015",
+    "method": "TKO",
+    "note": "Retained WBO Inter-Continental light-welterweight title",
+    "opponent": "Gabriel Fernando Punalef Calfin",
+    "place": "Manchester Velodrome, Manchester, England",
+    "result": "Win",
+    "round": "6 (10), 1:20"
+   },
+   {
+    "date": "6 Mar 2015",
+    "method": "TKO",
+    "note": "Won vacant WBO Inter-Continental light-welterweight title",
+    "opponent": "Cesar David Inalef",
+    "place": "Echo Arena, Liverpool, England",
+    "result": "Win",
+    "round": "5 (10), 1:03"
+   },
+   {
+    "date": "25 Oct 2014",
+    "method": "TKO",
+    "note": "Won vacant WBO European light-welterweight title",
+    "opponent": "Tom Stalker",
+    "place": "Echo Arena, Liverpool, England",
+    "result": "Win",
+    "round": "8 (10), 2:48"
+   },
+   {
+    "date": "26 Jul 2014",
+    "method": "TKO",
+    "note": "Won vacant Central Area light-welterweight title",
+    "opponent": "Nathan Brough",
+    "place": "Phones 4u Arena, Manchester, England",
+    "result": "Win",
+    "round": "2 (10), 0:58"
+   },
+   {
+    "date": "10 May 2014",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Krzysztof Szot",
+    "place": "Olympia, Liverpool, England",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "8 Mar 2014",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Aleksas Vaseris",
+    "place": "Bowlers Exhibition Centre, Manchester, England",
+    "result": "Win",
+    "round": "5 (6), 1:38"
+   },
+   {
+    "date": "22 Nov 2013",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Renald Garrido",
+    "place": "Bowlers Exhibition Centre, Manchester, England",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "7 Jun 2013",
+    "method": "KO",
+    "note": "",
+    "opponent": "Tom Price",
+    "place": "Winter Gardens, Blackpool, England",
+    "result": "Win",
+    "round": "2 (6), 1:53"
+   },
+   {
+    "date": "27 Apr 2013",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Mark McKray",
+    "place": "Sheffield Arena, Sheffield, England",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "9 Mar 2013",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Carl Allen",
+    "place": "De Vere Whites Hotel, Bolton, England",
+    "result": "Win",
+    "round": "4 (4)"
+   },
+   {
+    "date": "14 Dec 2012",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Johnny Greaves",
+    "place": "Winter Gardens, Blackpool, England",
+    "result": "Win",
+    "round": "1 (4), 1:46"
+   },
+   {
+    "date": "22 Sep 2012",
+    "method": "PTS",
+    "note": "",
+    "opponent": "Carl Allen",
+    "place": "Bowlers Exhibition Centre, Manchester, England",
+    "result": "Win",
+    "round": "4"
+   }
+  ],
+  "kos": 14,
+  "losses": 2,
+  "nickname": "El Gato",
+  "reachCm": 175,
+  "stance": "Southpaw",
+  "wiki": "https://en.wikipedia.org/wiki/Jack_Catterall",
+  "wins": 33
+ },
  "Jacob Bank": {
   "born": "2001-02-09",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 183,
   "history": [
@@ -8387,7 +9389,7 @@
  },
  "Jadier Herrera": {
   "born": "2002-09-09",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 180,
   "history": [
@@ -8562,7 +9564,7 @@
   "wins": 18
  },
  "Jake Paul": {
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 185,
   "history": [
@@ -8717,7 +9719,7 @@
  },
  "Janibek Alimkhanuly": {
   "born": "1993-04-01",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 182,
   "history": [
@@ -8884,7 +9886,7 @@
  },
  "Jaron Ennis": {
   "born": "1997-06-26",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 178,
   "history": [
@@ -9238,7 +10240,7 @@
  },
  "Jarrell Miller": {
   "born": "1988-07-15",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 2,
   "heightCm": 193,
   "history": [
@@ -9540,7 +10542,7 @@
  },
  "Jazza Dickens": {
   "born": "1991-04-12",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 165,
   "history": [
@@ -9942,7 +10944,7 @@
  },
  "Joe Cordina": {
   "born": "1991-12-01",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -10152,7 +11154,7 @@
  },
  "Joey Canoy": {
   "born": "1993-06-27",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 2,
   "heightCm": 160,
   "history": [
@@ -10472,7 +11474,7 @@
  },
  "Jono Carroll": {
   "born": "1992-04-12",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 170,
   "history": [
@@ -10756,7 +11758,7 @@
  },
  "Jordan Thompson (boxer)": {
   "born": "1993-06-07",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 198,
   "history": [
@@ -10922,7 +11924,7 @@
  },
  "Joseph Parker": {
   "born": "1992-01-09",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 193,
   "history": [
@@ -11302,7 +12304,7 @@
  },
  "Josh Kelly (boxer)": {
   "born": "1994-03-07",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 178,
   "history": [
@@ -11506,7 +12508,7 @@
  },
  "Junto Nakatani": {
   "born": "1998-01-02",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -11818,7 +12820,7 @@
  },
  "Kazuto Ioka": {
   "born": "1989-03-24",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 164,
   "history": [
@@ -12174,7 +13176,7 @@
  },
  "Kell Brook": {
   "born": "1986-05-03",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -12582,7 +13584,7 @@
  },
  "Kyosuke Takami": {
   "born": "2002-04-05",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 166,
   "history": [
@@ -12704,7 +13706,7 @@
  },
  "Lewis Crocker": {
   "born": "1997-01-06",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -12934,7 +13936,7 @@
  },
  "Lewis Edmondson": {
   "born": "1995-11-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 185,
   "history": [
@@ -13065,7 +14067,7 @@
  },
  "Liam Paro": {
   "born": "1996-04-16",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 174,
   "history": [
@@ -13349,7 +14351,7 @@
  },
  "Lindolfo Delgado": {
   "born": "1994-12-31",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "history": [
    {
@@ -13578,7 +14580,7 @@
  },
  "Linn Sandström": {
   "born": "1991-11-08",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 4,
   "heightCm": 160,
   "kos": 2,
@@ -13590,7 +14592,7 @@
  },
  "Martin Bakole": {
   "born": "1993-06-01",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 198,
   "history": [
@@ -13830,7 +14832,7 @@
  },
  "Masataka Taniguchi": {
   "born": "1994-01-19",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 163,
   "history": [
@@ -14096,7 +15098,7 @@
  },
  "Mauricio Lara": {
   "born": "1998-02-23",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 2,
   "heightCm": 170,
   "history": [
@@ -14444,7 +15446,7 @@
  },
  "Mikaela Mayer": {
   "born": "1990-07-04",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
@@ -14698,7 +15700,7 @@
  },
  "Molly McCann": {
   "born": "1990-05-04",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 163,
   "history": [
@@ -14762,7 +15764,7 @@
  },
  "Moses Itauma": {
   "born": "2004-12-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 194,
   "history": [
@@ -14911,7 +15913,7 @@
  },
  "Naoya Inoue": {
   "born": "1993-04-10",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 165,
   "history": [
@@ -15229,7 +16231,7 @@
  },
  "Nick Ball (boxer)": {
   "born": "1997-02-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 157,
   "history": [
@@ -15478,7 +16480,7 @@
  },
  "Oscar Collazo (boxer)": {
   "born": "1997-01-15",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 157,
   "history": [
@@ -15727,9 +16729,85 @@
   "wiki": "https://en.wikipedia.org/wiki/Oshae_Jones",
   "wins": 9
  },
+ "Patrick Brown (boxer)": {
+  "born": "1999-11-11",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 191,
+  "history": [
+   {
+    "date": "19 Sep 2026",
+    "method": "KO",
+    "note": "Retained WBA International and IBF Intercontinental cruiserweight titles; Won vacant British and Commonwealth cruiserweight titles",
+    "opponent": "John Hedges",
+    "place": "Co-op Live, Manchester, England",
+    "result": "Win",
+    "round": "6 (12), 2:36"
+   },
+   {
+    "date": "3 Apr 2026",
+    "method": "TKO",
+    "note": "Won vacant WBA International and IBF Intercontinental cruiserweight titles",
+    "opponent": "Vasil Ducar",
+    "place": "Planet Ice, Altrincham, England",
+    "result": "Win",
+    "round": "8 (10), 2:58"
+   },
+   {
+    "date": "1 Nov 2025",
+    "method": "KO",
+    "note": "",
+    "opponent": "Felix Valera",
+    "place": "Caribe Royale Orlando, Florida, United States",
+    "result": "Win",
+    "round": "2 (10), 1:31"
+   },
+   {
+    "date": "13 Sep 2025",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Austine Nnamdi",
+    "place": "Windsor Park, Belfast, Northern Ireland",
+    "result": "Win",
+    "round": "2 (8), 1:51"
+   },
+   {
+    "date": "5 Jul 2025",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Lewis Oakford",
+    "place": "AO Arena, Manchester, England",
+    "result": "Win",
+    "round": "1 (8), 2:06"
+   },
+   {
+    "date": "21 Jun 2025",
+    "method": "KO",
+    "note": "",
+    "opponent": "Ivan Duka",
+    "place": "bp pulse LIVE Arena, Birmingham, England",
+    "result": "Win",
+    "round": "2 (6), 1:02"
+   },
+   {
+    "date": "28 Mar 2025",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Federico Javier Grandone",
+    "place": "Planet Ice, Altrincham, England",
+    "result": "Win",
+    "round": "4 (6), 0:55"
+   }
+  ],
+  "kos": 7,
+  "losses": 0,
+  "stance": "Orthodox",
+  "wiki": "https://en.wikipedia.org/wiki/Patrick_Brown_%28boxer%29",
+  "wins": 7
+ },
  "Quaise Khademi": {
   "born": "1994-09-03",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 2,
   "heightCm": 168,
   "history": [
@@ -15904,7 +16982,7 @@
  },
  "Ramon Cardenas": {
   "born": "1995-11-07",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 165,
   "history": [
@@ -16189,7 +17267,7 @@
  },
  "Reece Bellotti": {
   "born": "1990-12-07",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 170,
   "history": [
@@ -16464,7 +17542,7 @@
  },
  "René Santiago": {
   "born": "1992-04-10",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 160,
   "history": [
@@ -16658,7 +17736,7 @@
  },
  "Reymart Gaballo": {
   "born": "1996-08-24",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 168,
   "history": [
@@ -16970,7 +18048,7 @@
  },
  "Richardson Hitchins": {
   "born": "1997-09-26",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 178,
   "history": [
@@ -17172,9 +18250,208 @@
   "wiki": "https://en.wikipedia.org/wiki/Richardson_Hitchins",
   "wins": 21
  },
+ "Robin Sirwan Safar": {
+  "born": "1992-11-30",
+  "checked": "2026-12-30",
+  "draws": 0,
+  "heightCm": 190,
+  "history": [
+   {
+    "date": "22 May 2026",
+    "method": "SD",
+    "note": "Won WBC silver cruiserweight title",
+    "opponent": "Yamil Peralta",
+    "place": "SAP Center, San Jose, California, USA",
+    "result": "Win",
+    "round": "12"
+   },
+   {
+    "date": "8 Nov 2025",
+    "method": "UD",
+    "note": "Won vacant WBA Continental Americas cruiserweight title",
+    "opponent": "Derick Miller Jr.",
+    "place": "Dickies Arena, Fort Worth, Texas, USA",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "29 Mar 2025",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Roberto Silva",
+    "place": "Poliforum Benito Juarez, Cancun, Mexico",
+    "result": "Win",
+    "round": "5 (10), 2:55"
+   },
+   {
+    "date": "18 May 2024",
+    "method": "UD",
+    "note": "",
+    "opponent": "Sergey Kovalev",
+    "place": "Kingdom Arena, Riyadh, Saudi Arabia",
+    "result": "Win",
+    "round": "10"
+   },
+   {
+    "date": "19 Apr 2023",
+    "method": "RTD",
+    "note": "",
+    "opponent": "DeShon Webster",
+    "place": "Whitesands Events Center, Plant City, Florida",
+    "result": "Win",
+    "round": "5 (8), 3:00"
+   },
+   {
+    "date": "19 Aug 2022",
+    "method": "KO",
+    "note": "",
+    "opponent": "Antonio Brown",
+    "place": "Commerce Casino, Commerce, California, USA",
+    "result": "Win",
+    "round": "1 (6), 1:12"
+   },
+   {
+    "date": "24 Nov 2021",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Chris Chatman",
+    "place": "The Dome at the Ballpark, Rosemont, Illinois, USA",
+    "result": "Win",
+    "round": "6 (8), 1:31"
+   },
+   {
+    "date": "10 Sep 2021",
+    "method": "UD",
+    "note": "",
+    "opponent": "Denis Grachev",
+    "place": "Tennis Center, Delray Beach, Florida, USA",
+    "result": "Win",
+    "round": "8"
+   },
+   {
+    "date": "17 Jul 2021",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Josue Obando",
+    "place": "Parkway Bank Sports Complex, Rosemont, Illinois, USA",
+    "result": "Win",
+    "round": "5 (8), 1:17"
+   },
+   {
+    "date": "4 Mar 2021",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Demetrius Banks",
+    "place": "Delray Beach Boxing Club, Delray Beach, Florida, USA",
+    "result": "Win",
+    "round": "5 (8), 0:12"
+   },
+   {
+    "date": "7 Dec 2019",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Quintell Thompson",
+    "place": "Showboat Hotel & Casino, Atlantic City, New Jersey, USA",
+    "result": "Win",
+    "round": "1 (6), 2:21"
+   },
+   {
+    "date": "20 Sep 2019",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Alfredo Contreras",
+    "place": "Commerce Casino, Commerce, California, USA",
+    "result": "Win",
+    "round": "1 (6), 2:03"
+   },
+   {
+    "date": "30 Mar 2019",
+    "method": "KO",
+    "note": "",
+    "opponent": "Israel Ornelas",
+    "place": "Cheer's Bar, Tijuana, Baja California, Mexico",
+    "result": "Win",
+    "round": "1 (6), 2:16"
+   },
+   {
+    "date": "1 Dec 2018",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Gennadi Stserbin",
+    "place": "Kulturhuset Valhall, Skävde, Sweden",
+    "result": "Win",
+    "round": "4 (4)"
+   },
+   {
+    "date": "21 Apr 2018",
+    "method": "UD",
+    "note": "",
+    "opponent": "Josip Perkovic",
+    "place": "Gärdehov, Sundsvall, Sweden",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "16 Dec 2017",
+    "method": "UD",
+    "note": "",
+    "opponent": "Levani Lukhutashvili",
+    "place": "En Arena, Stockholm, Sweden",
+    "result": "Win",
+    "round": "6"
+   },
+   {
+    "date": "30 Sep 2017",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Ondrej Budera",
+    "place": "Solnahallen, Solna, Sweden",
+    "result": "Win",
+    "round": "1 (4), 1:54"
+   },
+   {
+    "date": "9 Sep 2017",
+    "method": "UD",
+    "note": "",
+    "opponent": "Djorde Markovic",
+    "place": "En Arena, Stockholm, Sweden",
+    "result": "Win",
+    "round": "4"
+   },
+   {
+    "date": "10 Jun 2017",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Vukasin Obradovic",
+    "place": "Harry's, Jönköping, Sweden",
+    "result": "Win",
+    "round": "3 (4), 2:25"
+   },
+   {
+    "date": "8 Apr 2017",
+    "method": "TKO",
+    "note": "",
+    "opponent": "Tristan Khizanishvili",
+    "place": "Haninge Boxing Gym, Haninge, Sweden",
+    "result": "Win",
+    "round": "1 (4), 2:46"
+   }
+  ],
+  "kos": 13,
+  "losses": 0,
+  "nickname": "ROBZ/The Answer",
+  "photo": {
+   "credit": "Stockholm141",
+   "licence": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Robin_Safar_during_his_bout_against_Sergey_Kovalev_on_the_undercard_of_Tyson_Fury_vs_Oleksandr_Usyk_in_Saudi_Arabia,_May_18,_2024.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Robin_Safar_during_his_bout_against_Sergey_Kovalev_on_the_undercard_of_Tyson_Fury_vs_Oleksandr_Usyk_in_Saudi_Arabia%2C_May_18%2C_2024.jpg/500px-Robin_Safar_during_his_bout_against_Sergey_Kovalev_on_the_undercard_of_Tyson_Fury_vs_Oleksandr_Usyk_in_Saudi_Arabia%2C_May_18%2C_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "wiki": "https://en.wikipedia.org/wiki/Robin_Sirwan_Safar",
+  "wins": 20
+ },
  "Royston Barney-Smith": {
   "born": "2004-01-04",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "history": [
    {
@@ -17339,7 +18616,7 @@
  },
  "Ryan Garcia": {
   "born": "1998-08-08",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 179,
   "history": [
@@ -17612,7 +18889,7 @@
  },
  "Ryan Garner": {
   "born": "1998-01-05",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 168,
   "history": [
@@ -17806,7 +19083,7 @@
  },
  "Samuel Takyi": {
   "born": "2000-12-23",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -17908,7 +19185,7 @@
  },
  "Serhii Bohachuk": {
   "born": "1995-04-24",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 183,
   "history": [
@@ -18202,7 +19479,7 @@
  },
  "Shakiel Thompson": {
   "born": "1997-04-19",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 190,
   "kos": 11,
@@ -18214,7 +19491,7 @@
  },
  "Shokichi Iwata": {
   "born": "1996-02-02",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 163,
   "history": [
@@ -18399,7 +19676,7 @@
  },
  "Shurretta Metcalf": {
   "born": "1984-10-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 170,
   "history": [
@@ -18584,7 +19861,7 @@
  },
  "Stephanie Han": {
   "born": "1990-10-29",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 171,
   "history": [
@@ -18959,7 +20236,7 @@
  },
  "Takuma Inoue": {
   "born": "1995-12-26",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 164,
   "history": [
@@ -19198,7 +20475,7 @@
  },
  "Tenshin Nasukawa": {
   "born": "1998-08-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "history": [
    {
@@ -19306,7 +20583,7 @@
  },
  "Teofimo Lopez": {
   "born": "1997-07-30",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 173,
   "history": [
@@ -19552,7 +20829,7 @@
  },
  "Tony Yoka": {
   "born": "1992-04-28",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "history": [
    {
@@ -19750,7 +21027,7 @@
  },
  "Tyson Fury": {
   "born": "1988-08-12",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 1,
   "heightCm": 206,
   "history": [
@@ -20131,7 +21408,7 @@
  },
  "Vasiliy Lomachenko": {
   "born": "1988-02-17",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 170,
   "history": [
@@ -20341,7 +21618,7 @@
  },
  "William Zepeda": {
   "born": "1996-06-04",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "draws": 0,
   "heightCm": 175,
   "history": [
