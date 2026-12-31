@@ -288,7 +288,7 @@
   "country": "Japan",
   "channels": [],
   "start": "2026-12-31T05:00",
-  "mainWalk": "2026-12-31T10:30",
+  "mainWalk": "2026-12-31T11:00",
   "note": "No UK broadcaster has been confirmed. It streams on U-NEXT in Japan only.",
   "sources": [
    "https://ringside.tokyo/events/shisei-omisoka-2026-12-31",
@@ -366,12 +366,14 @@
   "country": "Thailand",
   "channels": [],
   "start": "2027-01-02T11:00",
-  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter streams it as pay-per-view, with coverage advertised from 14:00 UK time.",
+  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter sells it as online pay-per-view. Sources disagree on the start: 11:00 or 14:00 UK time.",
   "sources": [
    "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
    "https://schedule.fightnews.com/",
    "https://sports.yahoo.com/boxing/articles/floyd-mayweather-vs-matty-floyd-183723143.html",
-   "https://frontrowfightseries.com/fight-night/"
+   "https://frontrowfightseries.com/fight-night/",
+   "https://sports.yahoo.com/boxing/articles/mayweather-vs-floyd-full-fight-213000049.html",
+   "https://sports.yahoo.com/boxing/articles/floyd-mayweathers-first-fight-2027-181618790.html"
   ],
   "bouts": [
    {
@@ -383,6 +385,41 @@
    {
     "red": "My Mate Nate",
     "blue": "Tayo Ricci"
+   },
+   {
+    "red": "Prince Albert Pagara",
+    "blue": "Kentaro Endo",
+    "weight": "Super lightweight"
+   },
+   {
+    "red": "Shakiel Iqbal",
+    "blue": "Kritiphak Duangnut",
+    "weight": "Super featherweight"
+   },
+   {
+    "red": "Mairmuid Duffy",
+    "blue": "Supharoek Roekpijit",
+    "weight": "Welterweight"
+   },
+   {
+    "red": "Tristan James Hamm",
+    "blue": "Rattapol Kadamduan",
+    "weight": "Light heavyweight"
+   },
+   {
+    "red": "Tinapphop Kittipayak",
+    "blue": "Yuttapong Seekadon",
+    "weight": "Super middleweight"
+   },
+   {
+    "red": "Ivan Ognayon",
+    "blue": "Chilaphan Cawhayong",
+    "weight": "Featherweight"
+   },
+   {
+    "red": "Kanyaphat Baonok",
+    "blue": "Nanfon Chandaeng",
+    "weight": "Flyweight"
    }
   ]
  },
