@@ -13,6 +13,11 @@
   "wiki": "Adelaida Ruiz",
   "country": "United States"
  },
+ "adrian-maximiliano-robledo": {
+  "wins": 14,
+  "losses": 1,
+  "kos": 6
+ },
  "african-child": {},
  "ahmad-el-ahmad": {},
  "akane-fujiwara": {
@@ -21,6 +26,11 @@
  "albert-gonzalez": {},
  "alex-santisima-jr": {
   "country": "Philippines"
+ },
+ "alexander-duran": {
+  "wins": 21,
+  "losses": 2,
+  "kos": 7
  },
  "alexis-chaparro": {},
  "alistair-overeem": {
@@ -49,6 +59,12 @@
  "anthony-cacace": {
   "wiki": "Anthony Cacace",
   "country": "Northern Ireland"
+ },
+ "anthony-chavez": {
+  "wins": 13,
+  "losses": 4,
+  "kos": 4,
+  "draws": 1
  },
  "anthony-joshua": {
   "wiki": "Anthony Joshua",
@@ -119,6 +135,16 @@
  },
  "cain-sandoval": {},
  "carla-jade": {},
+ "carlos-de-leon-castro": {
+  "wins": 9,
+  "losses": 0,
+  "kos": 7
+ },
+ "carlos-garcia-garces": {
+  "wins": 7,
+  "losses": 0,
+  "kos": 6
+ },
  "caroline-dubois": {
   "wiki": "Caroline Dubois (boxer)",
   "country": "England"
@@ -228,6 +254,12 @@
   "country": "United States"
  },
  "francis-hogan": {},
+ "francisco-garcia-guillen": {
+  "wins": 12,
+  "losses": 2,
+  "kos": 9,
+  "draws": 1
+ },
  "fred-pullen": {},
  "germaine-brown": {
   "wins": 16,
@@ -281,6 +313,16 @@
  },
  "ionut-baluta": {
   "country": "Romania"
+ },
+ "isaac-lucero": {
+  "wins": 18,
+  "losses": 1,
+  "kos": 14
+ },
+ "isaiah-johnson": {
+  "wins": 13,
+  "losses": 1,
+  "kos": 9
  },
  "itati-zuleta-perrogon": {},
  "ivan-ognayon": {},

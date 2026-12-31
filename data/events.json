@@ -476,7 +476,8 @@
    "https://schedule.fightnews.com/",
    "https://www.boxingscene.com/schedule",
    "https://www.mostvaluablepromotions.com/the-last-walk-serrano-vs-falzon-fight-week-schedule/",
-   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a",
+   "https://www.fightmag.com/carlos-de-leon-vs-anthony-chavez-added-to-serrano-falzon-card/"
   ],
   "bouts": [
    {
@@ -541,6 +542,12 @@
     "weight": "Light flyweight",
     "rounds": 4,
     "women": true
+   },
+   {
+    "red": "Carlos De Leon Castro",
+    "blue": "Anthony Chavez",
+    "weight": "Lightweight",
+    "rounds": 6
    }
   ],
   "note": "The undercard starts at 21:15 and the main card at 01:00."
@@ -799,7 +806,9 @@
   "sources": [
    "https://boxingnext.com/fights/jacob-bank-vs-janibek-alimkhanuly/",
    "https://fightersweekly.com/fight-schedule/boxing/",
-   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a",
+   "https://shop.primetimeboxing.dk/arrangementer/vol11_thetakeover",
+   "https://fightnews.com/bank-in-final-preparations-for-wbo-title-fight-against-alimkhanuly/204759"
   ],
   "bouts": [
    {
@@ -859,7 +868,8 @@
     "weight": "Lightweight",
     "rounds": 4
    }
-  ]
+  ],
+  "note": "It may not be on DAZN. The promoter's ticket page says it is, but a report on 29 December says DAZN won't show it and the TV rights are being sold elsewhere."
  },
  {
   "date": "2027-01-23",
@@ -1290,6 +1300,44 @@
     "rounds": 10,
     "title": "WBA title",
     "women": true
+   }
+  ]
+ },
+ {
+  "date": "2027-02-05",
+  "venue": "",
+  "city": "La Paz",
+  "country": "Mexico",
+  "channels": [
+   {
+    "id": "youtube",
+    "ppv": false
+   }
+  ],
+  "promotion": "ProBox TV Mexico",
+  "start": "2027-02-06T02:00",
+  "note": "Free on the ProBox TV YouTube channel. The venue hasn't been announced.",
+  "sources": [
+   "https://www.boxingscene.com/articles/proboxtv-mexico-to-launch-monthly-series-on-february-5",
+   "https://boxingnews.com/news/proboxtv-mexico-monthly-series-launch",
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
+  ],
+  "bouts": [
+   {
+    "red": "Isaac Lucero",
+    "blue": "Alexander Duran",
+    "weight": "Super welterweight"
+   },
+   {
+    "red": "Adrian Maximiliano Robledo",
+    "blue": "Francisco Garcia Guillen",
+    "weight": "Super featherweight",
+    "rounds": 10
+   },
+   {
+    "red": "Isaiah Johnson",
+    "blue": "Carlos Garcia Garces",
+    "weight": "Welterweight"
    }
   ]
  },
