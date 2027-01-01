@@ -224,6 +224,7 @@
   "wiki": "Devin Haney",
   "country": "United States"
  },
+ "dtg": {},
  "duke-ragan": {
   "wiki": "Duke Ragan",
   "country": "United States"
@@ -261,6 +262,7 @@
   "draws": 1
  },
  "fred-pullen": {},
+ "gabrielle-cacciola": {},
  "germaine-brown": {
   "wins": 16,
   "losses": 4,
@@ -430,6 +432,7 @@
  },
  "kanyaphat-baonok": {},
  "kayla-allen": {},
+ "kaz-crossley": {},
  "kazuto-ioka": {
   "wiki": "Kazuto Ioka",
   "country": "Japan"
@@ -682,6 +685,7 @@
   "wiki": "Samuel Takyi",
   "country": "Ghana"
  },
+ "savage-dan": {},
  "sebastian-hernandez-reyes": {},
  "seiran-engel": {},
  "serhii-bohachuk": {
