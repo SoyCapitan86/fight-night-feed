@@ -294,7 +294,9 @@
    "https://ringside.tokyo/events/shisei-omisoka-2026-12-31",
    "https://www.maxboxing.com/news/kazuto-ioka-v-reymart-gaballo-preview-uk-time-and-how-to-watch",
    "https://fightersweekly.com/fight-schedule/boxing/",
-   "https://schedule.fightnews.com/"
+   "https://schedule.fightnews.com/",
+   "https://jogfire.com/u-next-boxing-nye-results-20261231/",
+   "https://theefinalride.com/new-years-eve-boxing-2026/"
   ],
   "bouts": [
    {
@@ -302,46 +304,80 @@
     "blue": "Reymart Gaballo",
     "weight": "Bantamweight",
     "rounds": 12,
-    "title": "IBF title eliminator"
+    "title": "IBF title eliminator",
+    "result": {
+     "winner": "Reymart Gaballo",
+     "method": "TKO",
+     "round": 1
+    }
    },
    {
     "red": "Daigo Higa",
     "blue": "Yonnaiquer Rondon",
     "rounds": 8,
-    "weight": "119 lb catchweight"
+    "weight": "119 lb catchweight",
+    "result": {
+     "winner": "Daigo Higa",
+     "method": "TKO",
+     "round": 3
+    }
    },
    {
     "red": "Daiya Kira",
     "blue": "Jean Carlos Vargas",
     "weight": "Flyweight",
     "rounds": 12,
-    "title": "Vacant WBA (Regular) title"
+    "title": "Vacant WBA (Regular) title",
+    "result": {
+     "winner": "Daiya Kira",
+     "method": "TKO",
+     "round": 9
+    }
    },
    {
     "red": "Masataka Taniguchi",
     "blue": "Erick Rosa",
     "rounds": 10,
-    "weight": "Light flyweight"
+    "weight": "Light flyweight",
+    "result": {
+     "winner": "Masataka Taniguchi",
+     "method": "Unanimous decision",
+     "round": 10
+    }
    },
    {
     "red": "Yuga Ozaki",
     "blue": "Arvin Magramo",
     "weight": "Light flyweight",
     "rounds": 10,
-    "title": "WBC title eliminator"
+    "title": "WBC title eliminator",
+    "result": {
+     "winner": "Yuga Ozaki",
+     "method": "KO",
+     "round": 4
+    }
    },
    {
     "red": "Yukinori Oguni",
     "blue": "Alex Santisima Jr.",
     "weight": "Super bantamweight",
-    "rounds": 8
+    "rounds": 8,
+    "result": {
+     "method": "Majority draw",
+     "round": 8
+    }
    },
    {
     "red": "Kantaro Juri",
     "blue": "Ryusei Baba",
     "weight": "Super flyweight",
     "rounds": 8,
-    "title": "Japanese title eliminator"
+    "title": "Japanese title eliminator",
+    "result": {
+     "winner": "Kantaro Juri",
+     "method": "Split decision",
+     "round": 8
+    }
    },
    {
     "red": "Akane Fujiwara",
@@ -349,13 +385,23 @@
     "weight": "Super bantamweight",
     "rounds": 8,
     "title": "OPBF title",
-    "women": true
+    "women": true,
+    "result": {
+     "winner": "Akane Fujiwara",
+     "method": "Unanimous decision",
+     "round": 8
+    }
    },
    {
     "red": "Kenshin Yura",
     "blue": "Romer Pinili",
     "weight": "Super lightweight",
-    "rounds": 8
+    "rounds": 8,
+    "result": {
+     "winner": "Kenshin Yura",
+     "method": "TKO",
+     "round": 2
+    }
    }
   ]
  },
@@ -366,14 +412,18 @@
   "country": "Thailand",
   "channels": [],
   "start": "2027-01-02T11:00",
-  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter sells it as online pay-per-view. Sources disagree on the start: 11:00 or 14:00 UK time.",
+  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter sells it as online pay-per-view. The venue lists 11:00 UK time, though the promoter has also advertised 14:00. A court case is trying to stop it, but it was still going ahead on 1 January.",
   "sources": [
    "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
    "https://schedule.fightnews.com/",
    "https://sports.yahoo.com/boxing/articles/floyd-mayweather-vs-matty-floyd-183723143.html",
    "https://frontrowfightseries.com/fight-night/",
    "https://sports.yahoo.com/boxing/articles/mayweather-vs-floyd-full-fight-213000049.html",
-   "https://sports.yahoo.com/boxing/articles/floyd-mayweathers-first-fight-2027-181618790.html"
+   "https://sports.yahoo.com/boxing/articles/floyd-mayweathers-first-fight-2027-181618790.html",
+   "https://uoblive.asia/event/floyd-mayweather-vs-matty-floyd-bangkok-2027-uob-live",
+   "https://sports.yahoo.com/boxing/articles/watch-floyd-mayweather-vs-matty-121716898.html",
+   "https://www.fight.tv/post/floyd-mayweather-vs-matty-floyd-start-time-card-how-to-watch",
+   "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-just-held-an-open-workout-despite-a-lawsuit-trying-to-stop-his-fight/"
   ],
   "bouts": [
    {
@@ -383,43 +433,47 @@
     "title": "Exhibition"
    },
    {
-    "red": "My Mate Nate",
-    "blue": "Tayo Ricci"
+    "red": "Tristan James Hamm",
+    "blue": "PJ Brittain",
+    "weight": "Light heavyweight",
+    "rounds": 4,
+    "title": "Exhibition"
    },
    {
     "red": "Prince Albert Pagara",
     "blue": "Kentaro Endo",
-    "weight": "Super lightweight"
+    "weight": "Super lightweight",
+    "rounds": 6
    },
    {
     "red": "Shakiel Iqbal",
-    "blue": "Kritiphak Duangnut",
-    "weight": "Super featherweight"
+    "blue": "Nirun Baonok",
+    "weight": "Super featherweight",
+    "rounds": 4
    },
    {
     "red": "Mairmuid Duffy",
     "blue": "Supharoek Roekpijit",
-    "weight": "Welterweight"
-   },
-   {
-    "red": "Tristan James Hamm",
-    "blue": "Rattapol Kadamduan",
-    "weight": "Light heavyweight"
+    "weight": "Welterweight",
+    "rounds": 4
    },
    {
     "red": "Tinapphop Kittipayak",
     "blue": "Yuttapong Seekadon",
-    "weight": "Super middleweight"
+    "weight": "Super middleweight",
+    "rounds": 6
    },
    {
     "red": "Ivan Ognayon",
     "blue": "Chilaphan Cawhayong",
-    "weight": "Featherweight"
+    "weight": "Featherweight",
+    "rounds": 6
    },
    {
     "red": "Kanyaphat Baonok",
     "blue": "Nanfon Chandaeng",
-    "weight": "Flyweight"
+    "weight": "Flyweight",
+    "rounds": 6
    }
   ]
  },
