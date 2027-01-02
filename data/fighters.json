@@ -143,6 +143,10 @@
   "country": "United States"
  },
  "cain-sandoval": {},
+ "cameron-lewis": {
+  "wins": 0,
+  "losses": 0
+ },
  "carla-jade": {},
  "carlos-de-leon-castro": {
   "wins": 9,
@@ -187,12 +191,6 @@
   "wins": 16,
   "losses": 1,
   "kos": 9
- },
- "colm-murphy": {
-  "country": "Northern Ireland",
-  "wins": 16,
-  "losses": 1,
-  "kos": 6
  },
  "conner-tudsbury": {},
  "connor-coyle": {
@@ -452,6 +450,13 @@
   "country": "England"
  },
  "juan-hernandez-martinez": {},
+ "juanfe-gomez": {
+  "country": "Spain",
+  "wins": 16,
+  "losses": 2,
+  "draws": 1,
+  "kos": 3
+ },
  "juanmita-lopez": {},
  "julian-rodriguez": {},
  "junto-nakatani": {
@@ -587,6 +592,10 @@
  "mikaela-mayer": {
   "wiki": "Mikaela Mayer",
   "country": "United States"
+ },
+ "mikey-evans": {
+  "wins": 0,
+  "losses": 0
  },
  "mikito-nakano": {},
  "mo-deen": {},
@@ -806,12 +815,6 @@
   "country": "France"
  },
  "tristan-james-hamm": {},
- "troy-coleman": {
-  "wins": 15,
-  "losses": 5,
-  "draws": 1,
-  "kos": 7
- },
  "tyrone-mckenna": {
   "country": "Northern Ireland"
  },

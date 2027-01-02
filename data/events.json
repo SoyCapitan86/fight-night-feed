@@ -773,7 +773,8 @@
    "https://boxingnext.com/fights/molly-mccann-vs-chloe-watson/",
    "https://www.boxingscene.com/schedule",
    "https://schedule.fightnews.com/",
-   "https://schedule.fightmag.com/events/molly-mccann-vs-chloe-watson/"
+   "https://schedule.fightmag.com/events/molly-mccann-vs-chloe-watson/",
+   "https://www.matchroomboxing.com/events/mccann-vs-watson/"
   ],
   "bouts": [
    {
@@ -793,14 +794,14 @@
    },
    {
     "red": "Ibraheem Sulaimaan",
-    "blue": "Colm Murphy",
+    "blue": "Juanfe Gomez",
     "weight": "Super featherweight",
     "title": "WBA International title",
     "rounds": 10
    },
    {
     "red": "Tom Rafferty",
-    "blue": "Troy Coleman",
+    "blue": "TBA",
     "weight": "Middleweight",
     "rounds": 8
    },
@@ -815,8 +816,17 @@
     "blue": "TBA",
     "weight": "Cruiserweight",
     "rounds": 6
+   },
+   {
+    "red": "Cameron Lewis",
+    "blue": "TBA"
+   },
+   {
+    "red": "Mikey Evans",
+    "blue": "TBA"
    }
-  ]
+  ],
+  "note": "The promoter now lists Juanfe Gomez against Ibraheem Sulaimaan, and no opponent for Tom Rafferty. Some listings still have Colm Murphy and Troy Coleman."
  },
  {
   "date": "2027-01-23",
@@ -1219,7 +1229,8 @@
    "https://boxingnext.com/fights/daniel-dubois-vs-joseph-parker/",
    "https://www.dazn.com/en-US/news/boxing/daniel-dubois-vs-joseph-parker-confirmed-date-wbo-world-heavyweight-title/1m8gqgtb46uoq116e9uzj9h114",
    "https://schedule.fightmag.com/events/daniel-dubois-vs-joseph-parker/",
-   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a"
+   "https://danrafael.substack.com/p/the-updated-daily-fight-schedule-23a",
+   "https://www.fightmag.com/opponents-listed-for-turner-and-richardson-on-dubois-vs-parker-undercard/"
   ],
   "bouts": [
    {
@@ -1280,7 +1291,7 @@
     "rounds": 4
    }
   ],
-  "note": "DAZN's own announcement calls it a pay-per-view. No price has been published. One source gives an 18:00 start."
+  "note": "DAZN's own announcement calls it a pay-per-view. No price has been published. One source gives an 18:00 start. Jack Turner's and Lewis Richardson's opponents are expected but not yet confirmed by the promoter."
  },
  {
   "date": "2027-01-30",
