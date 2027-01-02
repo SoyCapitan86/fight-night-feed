@@ -412,7 +412,7 @@
   "country": "Thailand",
   "channels": [],
   "start": "2027-01-02T11:00",
-  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter sells it as online pay-per-view. The venue lists 11:00 UK time, though the promoter has also advertised 14:00. A court case is trying to stop it, but it was still going ahead on 1 January.",
+  "note": "An exhibition, so it won't count on either record. No UK broadcaster has been confirmed. The promoter sells it as online pay-per-view. The venue lists 11:00 UK time, though the promoter has also advertised 14:00. Tristan Hamm's first opponent pulled out, and Thomas Hayden weighed in to replace him. Court cases are trying to stop the show, but the weigh-in went ahead on 1 January.",
   "sources": [
    "https://britishboxingnews.co.uk/blogs/boxing-over-christmas-and-new-year-every-fight-and-the-uk-times/",
    "https://schedule.fightnews.com/",
@@ -423,7 +423,9 @@
    "https://uoblive.asia/event/floyd-mayweather-vs-matty-floyd-bangkok-2027-uob-live",
    "https://sports.yahoo.com/boxing/articles/watch-floyd-mayweather-vs-matty-121716898.html",
    "https://www.fight.tv/post/floyd-mayweather-vs-matty-floyd-start-time-card-how-to-watch",
-   "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-just-held-an-open-workout-despite-a-lawsuit-trying-to-stop-his-fight/"
+   "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-just-held-an-open-workout-despite-a-lawsuit-trying-to-stop-his-fight/",
+   "https://fightnews.com/weigh-in-results-from-bangkok-thailand-mayweather-vs-floyd/204942",
+   "https://sports.yahoo.com/boxing/articles/floyd-mayweather-gives-more-26-224829790.html"
   ],
   "bouts": [
    {
@@ -434,8 +436,8 @@
    },
    {
     "red": "Tristan James Hamm",
-    "blue": "PJ Brittain",
-    "weight": "Light heavyweight",
+    "blue": "Thomas Hayden",
+    "weight": "Cruiserweight",
     "rounds": 4,
     "title": "Exhibition"
    },
@@ -443,37 +445,98 @@
     "red": "Prince Albert Pagara",
     "blue": "Kentaro Endo",
     "weight": "Super lightweight",
-    "rounds": 6
+    "rounds": 6,
+    "title": "Exhibition"
    },
    {
-    "red": "Shakiel Iqbal",
+    "red": "Reymark Alicaba",
     "blue": "Nirun Baonok",
-    "weight": "Super featherweight",
-    "rounds": 4
+    "weight": "Super bantamweight",
+    "rounds": 4,
+    "title": "Exhibition"
    },
    {
     "red": "Mairmuid Duffy",
     "blue": "Supharoek Roekpijit",
     "weight": "Welterweight",
-    "rounds": 4
+    "rounds": 4,
+    "title": "Exhibition"
    },
    {
     "red": "Tinapphop Kittipayak",
     "blue": "Yuttapong Seekadon",
-    "weight": "Super middleweight",
+    "weight": "Cruiserweight",
     "rounds": 6
    },
    {
     "red": "Ivan Ognayon",
     "blue": "Chilaphan Cawhayong",
-    "weight": "Featherweight",
-    "rounds": 6
+    "weight": "Super featherweight",
+    "rounds": 8,
+    "title": "ABF title"
    },
    {
     "red": "Kanyaphat Baonok",
     "blue": "Nanfon Chandaeng",
-    "weight": "Flyweight",
+    "weight": "Super flyweight",
+    "rounds": 4
+   },
+   {
+    "red": "Pamela Denise McClelland",
+    "blue": "Jittamat Phonta",
+    "weight": "Lightweight",
+    "rounds": 4,
+    "women": true
+   }
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "venue": "Hard Rock Live",
+  "city": "Hollywood",
+  "country": "United States",
+  "channels": [],
+  "start": "2027-01-03T21:00",
+  "promotion": "Fists of Fury",
+  "note": "No UK broadcaster has been confirmed. It streams free on CombatVisionTV's app and website, with a registered account.",
+  "sources": [
+   "https://schedule.fightnews.com/",
+   "https://www.maxboxing.com/news/armando-martinez-rabi-v-eridson-garcia-3-january-2027",
+   "https://www.fight.tv/post/armando-martinez-vs-eridson-garcia",
+   "https://casino.hardrock.com/hollywood/events/fists-of-fury"
+  ],
+  "bouts": [
+   {
+    "red": "Armando Martinez Rabi",
+    "blue": "Eridson Garcia",
+    "weight": "Lightweight",
+    "rounds": 12,
+    "title": "WBA title eliminator"
+   },
+   {
+    "red": "Jahyden Britton",
+    "blue": "Samuel Moses",
+    "weight": "Super middleweight",
+    "rounds": 10,
+    "title": "Vacant NABA title"
+   },
+   {
+    "red": "Yosdiel Napoles",
+    "blue": "Kevin Piedrahita",
+    "weight": "Lightweight",
+    "rounds": 8
+   },
+   {
+    "red": "Jean Baptiste Gabriel",
+    "blue": "Jeff Souffrant",
+    "weight": "Super welterweight",
     "rounds": 6
+   },
+   {
+    "red": "Jose Cortes",
+    "blue": "Armondo Reeves",
+    "weight": "Light heavyweight",
+    "rounds": 4
    }
   ]
  },

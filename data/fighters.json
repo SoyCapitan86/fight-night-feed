@@ -79,6 +79,15 @@
   "country": "United States"
  },
  "arbnor-jashari": {},
+ "armando-martinez-rabi": {
+  "wins": 19,
+  "losses": 0
+ },
+ "armondo-reeves": {
+  "wins": 6,
+  "losses": 36,
+  "draws": 3
+ },
  "arnold-barboza-jr": {
   "wiki": "Arnold Barboza Jr.",
   "country": "United States"
@@ -240,6 +249,10 @@
  "elise-soto": {},
  "emir-erkinbekov": {},
  "erick-rosa": {},
+ "eridson-garcia": {
+  "wins": 24,
+  "losses": 2
+ },
  "erika-night": {},
  "ermal-hadribeaj": {
   "wiki": "Ermal Hadribeaj",
@@ -348,6 +361,10 @@
   "wiki": "Jadier Herrera",
   "country": "Cuba"
  },
+ "jahyden-britton": {
+  "wins": 11,
+  "losses": 0
+ },
  "jake-goodwin": {
   "wins": 9,
   "losses": 3,
@@ -378,7 +395,16 @@
   "wiki": "Jazza Dickens",
   "country": "England"
  },
+ "jean-baptiste-gabriel": {
+  "wins": 6,
+  "losses": 0,
+  "draws": 2
+ },
  "jean-carlos-vargas": {},
+ "jeff-souffrant": {
+  "wins": 3,
+  "losses": 2
+ },
  "jerryanis-morales": {},
  "jesus-ramos": {},
  "jhon-orobio": {
@@ -387,6 +413,7 @@
   "losses": 0,
   "kos": 18
  },
+ "jittamat-phonta": {},
  "joe-cordina": {
   "wiki": "Joe Cordina",
   "country": "Wales"
@@ -411,6 +438,10 @@
   "country": "England"
  },
  "jorge-chavez": {},
+ "jose-cortes": {
+  "wins": 13,
+  "losses": 5
+ },
  "joseph-parker": {
   "wiki": "Joseph Parker",
   "country": "New Zealand"
@@ -448,6 +479,11 @@
  "kentaro-endo": {},
  "keoma-ali": {},
  "keven-beausejour": {},
+ "kevin-piedrahita": {
+  "wins": 10,
+  "losses": 5,
+  "draws": 1
+ },
  "kosuke-tomioka": {},
  "krystal-rosado": {},
  "kyosuke-takami": {
@@ -615,6 +651,7 @@
  },
  "owen-cooper": {},
  "paddy-walsh": {},
+ "pamela-denise-mcclelland": {},
  "pat-brown": {
   "wiki": "Patrick Brown (boxer)",
   "country": "England"
@@ -623,7 +660,6 @@
   "country": "Thailand"
  },
  "pieface": {},
- "pj-brittain": {},
  "pk-humble": {},
  "prince-albert-pagara": {},
  "quaise-khademi": {
@@ -647,6 +683,7 @@
   "wiki": "René Santiago",
   "country": "Puerto Rico"
  },
+ "reymark-alicaba": {},
  "reymart-gaballo": {
   "wiki": "Reymart Gaballo",
   "country": "Philippines"
@@ -681,6 +718,10 @@
  },
  "ryusei-matsumoto": {},
  "sa-rai-brown-el": {},
+ "samuel-moses": {
+  "wins": 10,
+  "losses": 1
+ },
  "samuel-takyi": {
   "wiki": "Samuel Takyi",
   "country": "Ghana"
@@ -692,7 +733,6 @@
   "wiki": "Serhii Bohachuk",
   "country": "Ukraine"
  },
- "shakiel-iqbal": {},
  "shakiel-thompson": {
   "wiki": "Shakiel Thompson",
   "country": "England"
@@ -751,6 +791,7 @@
   "losses": 1,
   "kos": 8
  },
+ "thomas-hayden": {},
  "thorbjorn-boudigaard": {},
  "tinapphop-kittipayak": {},
  "tito-sanchez": {},
@@ -808,6 +849,10 @@
   "kos": 4
  },
  "yonnaiquer-rondon": {},
+ "yosdiel-napoles": {
+  "wins": 7,
+  "losses": 1
+ },
  "young-bob": {},
  "yuga-ozaki": {},
  "yukinori-oguni": {
